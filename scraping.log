@@ -1,0 +1,2544 @@
+2025-11-19 23:33:58,327 - INFO - Processing 5 companies...
+2025-11-19 23:33:58,328 - INFO - Delay: 2.0s between requests
+2025-11-19 23:33:58,328 - INFO - 
+[1/5] (#1) Achelous Partners, LLC
+2025-11-19 23:33:58,328 - INFO - Searching for website...
+2025-11-19 23:33:58,784 - INFO -   Guessed: https://achelous.com
+2025-11-19 23:33:59,073 - INFO -   ✓ 1 emails: eric.zitter@achelous.com
+2025-11-19 23:34:01,077 - INFO - 
+[2/5] (#2) Luma Partners
+2025-11-19 23:34:01,077 - INFO - Searching for website...
+2025-11-19 23:34:01,392 - INFO -   Guessed: https://luma.com
+2025-11-19 23:34:01,727 - INFO -   ✗ No emails found
+2025-11-19 23:34:03,730 - INFO - 
+[3/5] (#3) Bankers Capital International
+2025-11-19 23:34:03,730 - INFO - Searching for website...
+2025-11-19 23:34:03,890 - INFO -   ✗ No emails found
+2025-11-19 23:34:05,896 - INFO - 
+[4/5] (#4) Mid Cap Advisors
+2025-11-19 23:34:05,897 - INFO - Searching for website...
+2025-11-19 23:34:06,592 - INFO -   Guessed: https://midcapadvisors.com
+2025-11-19 23:34:07,079 - INFO -   ✓ 1 emails: john.poppe@midcapadvisors.com
+2025-11-19 23:34:09,084 - INFO - 
+[5/5] (#5) Two Roads Advisors
+2025-11-19 23:34:09,085 - INFO - Searching for website...
+2025-11-19 23:34:09,469 - INFO -   Guessed: https://tworoadsadvisors.com
+2025-11-19 23:34:09,775 - INFO -   ✓ 8 emails: info@tworoadsadvisors.com, john@tworoadsadvisors.com, josef@tworoadsadvisors.com, kevin@tworoadsadvisors.com, matt@tworoadsadvisors.com, mike@wpcapadvisors.com, nate@tworoadsadvisors.com, rob@tworoadsadvisors.com
+2025-11-19 23:34:11,781 - INFO - 
+============================================================
+2025-11-19 23:34:11,782 - INFO - COMPLETE!
+2025-11-19 23:34:11,782 - INFO - ============================================================
+2025-11-19 23:34:11,782 - INFO - Companies: 5
+2025-11-19 23:34:11,782 - INFO - Websites found: 4 (80.0%)
+2025-11-19 23:34:11,782 - INFO - Emails found: 3 (60.0%)
+2025-11-19 23:34:11,782 - INFO - Total emails: 10
+2025-11-19 23:34:11,782 - INFO - Time: 0.2 minutes
+2025-11-19 23:34:11,782 - INFO - Results saved to: results.csv
+2025-11-19 23:35:53,101 - INFO - Processing 464 companies...
+2025-11-19 23:35:53,101 - INFO - Delay: 2.0s between requests
+2025-11-19 23:35:53,101 - INFO - 
+[1/464] (#1) Achelous Partners, LLC
+2025-11-19 23:35:53,101 - INFO - Searching for website...
+2025-11-19 23:35:53,327 - INFO -   Guessed: https://achelous.com
+2025-11-19 23:35:53,472 - INFO -   ✓ 1 emails: eric.zitter@achelous.com
+2025-11-19 23:35:55,477 - INFO - 
+[2/464] (#2) Luma Partners
+2025-11-19 23:35:55,478 - INFO - Searching for website...
+2025-11-19 23:35:55,805 - INFO -   Guessed: https://luma.com
+2025-11-19 23:35:56,109 - INFO -   ✗ No emails found
+2025-11-19 23:35:58,115 - INFO - 
+[3/464] (#3) Bankers Capital International
+2025-11-19 23:35:58,116 - INFO - Searching for website...
+2025-11-19 23:35:58,223 - INFO -   ✗ No emails found
+2025-11-19 23:36:00,226 - INFO - 
+[4/464] (#4) Mid Cap Advisors
+2025-11-19 23:36:00,228 - INFO - Searching for website...
+2025-11-19 23:36:00,691 - INFO -   Guessed: https://midcapadvisors.com
+2025-11-19 23:36:01,175 - INFO -   ✓ 1 emails: john.poppe@midcapadvisors.com
+2025-11-19 23:36:03,179 - INFO - 
+[5/464] (#5) Two Roads Advisors
+2025-11-19 23:36:03,179 - INFO - Searching for website...
+2025-11-19 23:36:03,371 - INFO -   Guessed: https://tworoadsadvisors.com
+2025-11-19 23:36:03,460 - INFO -   ✓ 8 emails: info@tworoadsadvisors.com, john@tworoadsadvisors.com, josef@tworoadsadvisors.com, kevin@tworoadsadvisors.com, matt@tworoadsadvisors.com, mike@wpcapadvisors.com, nate@tworoadsadvisors.com, rob@tworoadsadvisors.com
+2025-11-19 23:36:05,465 - INFO - 
+[6/464] (#6) Oberon Securities
+2025-11-19 23:36:05,465 - INFO - Searching for website...
+2025-11-19 23:36:10,181 - INFO -   Guessed: https://oberonsecurities.com
+2025-11-19 23:36:19,301 - INFO -   ✓ 2 emails: info@oberonsecurities.com, your@email.com
+2025-11-19 23:36:21,307 - INFO - 
+[7/464] (#7) Corporate Fuel
+2025-11-19 23:36:21,307 - INFO - Searching for website...
+2025-11-19 23:36:21,811 - INFO -   Guessed: https://corporatefuel.com
+2025-11-19 23:36:22,799 - INFO -   ✗ No emails found
+2025-11-19 23:36:24,805 - INFO - 
+[8/464] (#8) TM Capital
+2025-11-19 23:36:24,805 - INFO - Searching for website...
+2025-11-19 23:36:25,907 - INFO -   Guessed: https://tm.com
+2025-11-19 23:36:27,001 - INFO -   ✗ No emails found
+2025-11-19 23:36:29,006 - INFO - 
+[9/464] (#9) Cypress Associates
+2025-11-19 23:36:29,006 - INFO - Searching for website...
+2025-11-19 23:36:29,420 - INFO -   Guessed: https://cypressassociates.com
+2025-11-19 23:36:29,693 - INFO -   ✗ No emails found
+2025-11-19 23:36:31,696 - INFO - 
+[10/464] (#10) Triangle Capital
+2025-11-19 23:36:31,697 - INFO - Searching for website...
+2025-11-19 23:36:32,421 - INFO -   ✗ No emails found
+2025-11-19 23:36:34,425 - INFO - 
+[11/464] (#11) Scott-Macon
+2025-11-19 23:36:34,425 - INFO - Searching for website...
+2025-11-19 23:36:34,842 - INFO -   ✗ No emails found
+2025-11-19 23:36:36,847 - INFO - 
+[12/464] (#12) Pickwick Capital Partners
+2025-11-19 23:36:36,847 - INFO - Searching for website...
+2025-11-19 23:36:37,545 - INFO -   ✗ No emails found
+2025-11-19 23:36:39,550 - INFO - 
+[13/464] (#13) Young America Capital
+2025-11-19 23:36:39,551 - INFO - Searching for website...
+2025-11-19 23:36:49,899 - INFO -   ✗ No emails found
+2025-11-19 23:36:51,902 - INFO - 
+[14/464] (#14) Republic Capital Group
+2025-11-19 23:36:51,903 - INFO - Searching for website...
+2025-11-19 23:36:52,319 - INFO -   Guessed: https://republic.com
+2025-11-19 23:36:53,386 - INFO -   ✓ 3 emails: investors@republic.co, issuers@republic.co, team@republic.co
+2025-11-19 23:36:55,392 - INFO - 
+[15/464] (#15) Berkery Noyes
+2025-11-19 23:36:55,392 - INFO - Searching for website...
+2025-11-19 23:36:57,743 - INFO -   Guessed: https://berkerynoyes.com
+2025-11-19 23:37:08,449 - INFO -   ✗ No emails found
+2025-11-19 23:37:10,454 - INFO - 
+[16/464] (#16) Coview Capital
+2025-11-19 23:37:10,454 - INFO - Searching for website...
+2025-11-19 23:37:11,131 - INFO -   Guessed: https://coview.com
+2025-11-19 23:37:11,646 - INFO -   ✗ No emails found
+2025-11-19 23:37:13,651 - INFO - 
+[17/464] (#17) TerraNova Capital Partners
+2025-11-19 23:37:13,651 - INFO - Searching for website...
+2025-11-19 23:37:14,461 - INFO -   Guessed: https://terranova.net
+2025-11-19 23:37:15,291 - INFO -   ✓ 2 emails: Billing@TerraNova.Net, Support@TerraNova.Net
+2025-11-19 23:37:17,295 - INFO - 
+[18/464] (#18) Aleutian Capital
+2025-11-19 23:37:17,296 - INFO - Searching for website...
+2025-11-19 23:37:17,982 - INFO -   Guessed: https://aleutian.com
+2025-11-19 23:37:18,475 - INFO -   ✗ No emails found
+2025-11-19 23:37:20,480 - INFO - 
+[19/464] (#19) Bentley Associates
+2025-11-19 23:37:20,481 - INFO - Searching for website...
+2025-11-19 23:37:23,943 - INFO -   Guessed: https://bentleyassociates.com
+2025-11-19 23:37:27,222 - INFO -   ✗ No emails found
+2025-11-19 23:37:29,227 - INFO - 
+[20/464] (#20) Aegis Energy
+2025-11-19 23:37:29,228 - INFO - Searching for website...
+2025-11-19 23:37:33,693 - INFO -   Guessed: https://aegisenergy.com
+2025-11-19 23:37:34,590 - INFO -   ✗ No emails found
+2025-11-19 23:37:36,593 - INFO - 
+[21/464] (#21) Agile Equity
+2025-11-19 23:37:36,593 - INFO - Searching for website...
+2025-11-19 23:37:37,034 - INFO -   ✗ No emails found
+2025-11-19 23:37:39,039 - INFO - 
+[22/464] (#22) AGM Partners LLC
+2025-11-19 23:37:39,040 - INFO - Searching for website...
+2025-11-19 23:37:45,042 - INFO -   ✗ No emails found
+2025-11-19 23:37:47,048 - INFO - 
+[23/464] (#23) Akin Bay Company LLC
+2025-11-19 23:37:47,048 - INFO - Searching for website...
+2025-11-19 23:37:47,314 - INFO -   ✗ No emails found
+2025-11-19 23:37:49,320 - INFO - 
+[24/464] (#24) Allen Holding Inc.
+2025-11-19 23:37:49,320 - INFO - Searching for website...
+2025-11-19 23:37:50,186 - INFO -   Guessed: https://allenholding.com
+2025-11-19 23:37:50,432 - INFO -   ✗ No emails found
+2025-11-19 23:37:52,433 - INFO - 
+[25/464] (#25) Alliance Capital Partners, Inc.
+2025-11-19 23:37:52,434 - INFO - Searching for website...
+2025-11-19 23:37:53,229 - INFO -   Guessed: https://alliance.com
+2025-11-19 23:37:54,004 - INFO -   ✓ 1 emails: info@alliance.com
+2025-11-19 23:37:56,009 - INFO - 
+============================================================
+2025-11-19 23:37:56,010 - INFO - Progress: 25/464
+2025-11-19 23:37:56,010 - INFO - Websites: 17 (68.0%)
+2025-11-19 23:37:56,010 - INFO - Emails: 7 (28.0%)
+2025-11-19 23:37:56,011 - INFO - Rate: 12.2/min | ETA: 36.0 min
+2025-11-19 23:37:56,011 - INFO - ============================================================
+
+2025-11-19 23:37:56,011 - INFO - 
+[26/464] (#26) Allomet Partners LLC
+2025-11-19 23:37:56,011 - INFO - Searching for website...
+2025-11-19 23:37:57,072 - INFO -   ✗ No emails found
+2025-11-19 23:37:59,076 - INFO - 
+[27/464] (#27) Alpha Capital Corporation
+2025-11-19 23:37:59,076 - INFO - Searching for website...
+2025-11-19 23:37:59,240 - INFO -   ✗ No emails found
+2025-11-19 23:38:01,241 - INFO - 
+[28/464] (#28) Alpine Capital Group
+2025-11-19 23:38:01,241 - INFO - Searching for website...
+2025-11-19 23:38:06,531 - INFO -   ✗ No emails found
+2025-11-19 23:38:08,534 - INFO - 
+[29/464] (#29) Alternative Capital Partners
+2025-11-19 23:38:08,534 - INFO - Searching for website...
+2025-11-19 23:38:09,113 - INFO -   ✗ No emails found
+2025-11-19 23:38:11,116 - INFO - 
+[30/464] (#30) AMA Capital Partners LLC
+2025-11-19 23:38:11,116 - INFO - Searching for website...
+2025-11-19 23:38:12,684 - INFO -   Guessed: https://ama.com
+2025-11-19 23:38:13,654 - INFO -   ✓ 1 emails: admin@telepathy.com
+2025-11-19 23:38:15,660 - INFO - 
+[31/464] (#31) AmerAsia Capital Partners, LLC
+2025-11-19 23:38:15,660 - INFO - Searching for website...
+2025-11-19 23:38:16,415 - INFO -   ✗ No emails found
+2025-11-19 23:38:18,420 - INFO - 
+[32/464] (#32) American Corporate Services. Inc.
+2025-11-19 23:38:18,421 - INFO - Searching for website...
+2025-11-19 23:38:18,651 - INFO -   ✗ No emails found
+2025-11-19 23:38:20,657 - INFO - 
+[33/464] (#33) American Medtech Advisors LLC
+2025-11-19 23:38:20,657 - INFO - Searching for website...
+2025-11-19 23:38:20,837 - INFO -   ✗ No emails found
+2025-11-19 23:38:22,842 - INFO - 
+[34/464] (#34) Andrew, Alexander, Wise, & Company
+2025-11-19 23:38:22,843 - INFO - Searching for website...
+2025-11-19 23:38:23,088 - INFO -   ✗ No emails found
+2025-11-19 23:38:25,092 - INFO - 
+[35/464] (#35) Anniston Capital, Inc.
+2025-11-19 23:38:25,093 - INFO - Searching for website...
+2025-11-19 23:38:25,994 - INFO -   Guessed: https://anniston.com
+2025-11-19 23:38:26,422 - INFO -   ✗ No emails found
+2025-11-19 23:38:28,422 - INFO - 
+[36/464] (#36) Array Capital, LLC
+2025-11-19 23:38:28,423 - INFO - Searching for website...
+2025-11-19 23:38:28,606 - INFO -   Guessed: https://array.com
+2025-11-19 23:38:28,661 - INFO -   ✗ No emails found
+2025-11-19 23:38:30,666 - INFO - 
+[37/464] (#37) Arview Holdings, Inc.
+2025-11-19 23:38:30,667 - INFO - Searching for website...
+2025-11-19 23:38:32,631 - INFO -   Guessed: https://arviewholdings.com
+2025-11-19 23:38:33,160 - INFO -   ✗ No emails found
+2025-11-19 23:38:35,161 - INFO - 
+[38/464] (#38) Asante Partners LLC
+2025-11-19 23:38:35,162 - INFO - Searching for website...
+2025-11-19 23:38:37,153 - INFO -   ✗ No emails found
+2025-11-19 23:38:39,154 - INFO - 
+[39/464] (#39) Ashir Capital, Inc.
+2025-11-19 23:38:39,155 - INFO - Searching for website...
+2025-11-19 23:38:40,268 - INFO -   ✗ No emails found
+2025-11-19 23:38:42,273 - INFO - 
+[40/464] (#40) Asset Management Services LLC
+2025-11-19 23:38:42,274 - INFO - Searching for website...
+2025-11-19 23:38:42,881 - INFO -   ✗ No emails found
+2025-11-19 23:38:44,884 - INFO - 
+[41/464] (#41) Astor Group, LLC
+2025-11-19 23:38:44,884 - INFO - Searching for website...
+2025-11-19 23:38:45,346 - INFO -   Guessed: https://astor.net
+2025-11-19 23:38:45,376 - INFO -   ✗ No emails found
+2025-11-19 23:38:47,381 - INFO - 
+[42/464] (#42) Athelera LLC
+2025-11-19 23:38:47,382 - INFO - Searching for website...
+2025-11-19 23:38:47,631 - INFO -   ✗ No emails found
+2025-11-19 23:38:49,632 - INFO - 
+[43/464] (#43) Atlas Capital Services, LLC
+2025-11-19 23:38:49,632 - INFO - Searching for website...
+2025-11-19 23:38:53,600 - INFO -   Guessed: https://atlasservices.com
+2025-11-19 23:38:55,858 - INFO -   ✗ No emails found
+2025-11-19 23:38:57,864 - INFO - 
+[44/464] (#44) Aubridge Partners
+2025-11-19 23:38:57,864 - INFO - Searching for website...
+2025-11-19 23:38:58,205 - INFO -   ✗ No emails found
+2025-11-19 23:39:00,206 - INFO - 
+[45/464] (#45) Aurora Capital LLC
+2025-11-19 23:39:00,206 - INFO - Searching for website...
+2025-11-19 23:39:10,540 - INFO -   ✗ No emails found
+2025-11-19 23:39:12,546 - INFO - 
+[46/464] (#46) Avalon Group, Ltd.
+2025-11-19 23:39:12,547 - INFO - Searching for website...
+2025-11-19 23:39:12,827 - INFO -   ✗ No emails found
+2025-11-19 23:39:14,828 - INFO - 
+[47/464] (#47) Avec Capital, LLC
+2025-11-19 23:39:14,829 - INFO - Searching for website...
+2025-11-19 23:39:20,681 - INFO -   Guessed: https://avec.net
+2025-11-19 23:39:20,885 - INFO -   ✗ No emails found
+2025-11-19 23:39:22,887 - INFO - 
+[48/464] (#48) Azla Advisors
+2025-11-19 23:39:22,887 - INFO - Searching for website...
+2025-11-19 23:39:23,070 - INFO -   ✗ No emails found
+2025-11-19 23:39:25,075 - INFO - 
+[49/464] (#49) Barman Capital LLC
+2025-11-19 23:39:25,076 - INFO - Searching for website...
+2025-11-19 23:39:25,415 - INFO -   ✗ No emails found
+2025-11-19 23:39:27,420 - INFO - 
+[50/464] (#50) Barnett & Partners, LLC
+2025-11-19 23:39:27,421 - INFO - Searching for website...
+2025-11-19 23:39:27,703 - INFO -   ✗ No emails found
+2025-11-19 23:39:29,708 - INFO - 
+============================================================
+2025-11-19 23:39:29,708 - INFO - Progress: 50/464
+2025-11-19 23:39:29,708 - INFO - Websites: 24 (48.0%)
+2025-11-19 23:39:29,709 - INFO - Emails: 8 (16.0%)
+2025-11-19 23:39:29,709 - INFO - Rate: 13.8/min | ETA: 29.9 min
+2025-11-19 23:39:29,709 - INFO - ============================================================
+
+2025-11-19 23:39:29,709 - INFO - 
+[51/464] (#51) Baron Advisors LLC
+2025-11-19 23:39:29,709 - INFO - Searching for website...
+2025-11-19 23:39:39,910 - INFO -   ✗ No emails found
+2025-11-19 23:39:41,915 - INFO - 
+[52/464] (#52) Baytree Capital Associates, LLC
+2025-11-19 23:39:41,916 - INFO - Searching for website...
+2025-11-19 23:39:52,173 - INFO -   ✗ No emails found
+2025-11-19 23:39:54,174 - INFO - 
+[53/464] (#53) Belstone Capital LLC
+2025-11-19 23:39:54,174 - INFO - Searching for website...
+2025-11-19 23:39:54,538 - INFO -   Guessed: https://belstone.com
+2025-11-19 23:39:55,618 - INFO -   ✗ No emails found
+2025-11-19 23:39:57,623 - INFO - 
+[54/464] (#54) Bentley Associates L.P.
+2025-11-19 23:39:57,624 - INFO - Searching for website...
+2025-11-19 23:39:57,793 - INFO -   ✗ No emails found
+2025-11-19 23:39:59,798 - INFO - 
+[55/464] (#55) Berenson & Company
+2025-11-19 23:39:59,799 - INFO - Searching for website...
+2025-11-19 23:40:00,045 - INFO -   ✗ No emails found
+2025-11-19 23:40:02,049 - INFO - 
+[56/464] (#56) Berkshire Capital Corporation
+2025-11-19 23:40:02,050 - INFO - Searching for website...
+2025-11-19 23:40:02,246 - INFO -   ✗ No emails found
+2025-11-19 23:40:04,250 - INFO - 
+[57/464] (#57) Blackcomb Advisors LLC
+2025-11-19 23:40:04,251 - INFO - Searching for website...
+2025-11-19 23:40:04,534 - INFO -   ✗ No emails found
+2025-11-19 23:40:06,535 - INFO - 
+[58/464] (#58) Blitzer, Clancy & Company
+2025-11-19 23:40:06,536 - INFO - Searching for website...
+2025-11-19 23:40:06,687 - INFO -   ✗ No emails found
+2025-11-19 23:40:08,693 - INFO - 
+[59/464] (#59) Bollinger, Wells, Lett, & Co. Inc.
+2025-11-19 23:40:08,693 - INFO - Searching for website...
+2025-11-19 23:40:08,938 - INFO -   ✗ No emails found
+2025-11-19 23:40:10,943 - INFO - 
+[60/464] (#60) BOVARO Partners, LLC
+2025-11-19 23:40:10,943 - INFO - Searching for website...
+2025-11-19 23:40:11,570 - INFO -   ✗ No emails found
+2025-11-19 23:40:13,574 - INFO - 
+[61/464] (#61) Bozano, Simonsen Securities, Inc.
+2025-11-19 23:40:13,574 - INFO - Searching for website...
+2025-11-19 23:40:13,724 - INFO -   ✗ No emails found
+2025-11-19 23:40:15,728 - INFO - 
+[62/464] (#62) BPC Group LLC
+2025-11-19 23:40:15,729 - INFO - Searching for website...
+2025-11-19 23:40:16,200 - INFO -   Guessed: https://bpc.com
+2025-11-19 23:40:16,462 - INFO -   ✓ 1 emails: hello@bpc.com
+2025-11-19 23:40:18,465 - INFO - 
+[63/464] (#63) Brittany Capital Group Inc.
+2025-11-19 23:40:18,465 - INFO - Searching for website...
+2025-11-19 23:40:24,792 - INFO -   Guessed: https://brittany.com
+2025-11-19 23:40:34,627 - INFO -   ✗ No emails found
+2025-11-19 23:40:36,632 - INFO - 
+[64/464] (#64) Broadband Capital Management LLC
+2025-11-19 23:40:36,633 - INFO - Searching for website...
+2025-11-19 23:40:37,503 - INFO -   Guessed: https://broadbandmanagement.com
+2025-11-19 23:40:38,421 - INFO -   ✗ No emails found
+2025-11-19 23:40:40,425 - INFO - 
+[65/464] (#65) Broadmark Capital, LLC
+2025-11-19 23:40:40,425 - INFO - Searching for website...
+2025-11-19 23:40:51,062 - INFO -   ✗ No emails found
+2025-11-19 23:40:53,068 - INFO - 
+[66/464] (#66) Brocair Partners LLC
+2025-11-19 23:40:53,069 - INFO - Searching for website...
+2025-11-19 23:40:59,042 - INFO -   ✗ No emails found
+2025-11-19 23:41:01,047 - INFO - 
+[67/464] (#67) Brock Capital Group LLC
+2025-11-19 23:41:01,048 - INFO - Searching for website...
+2025-11-19 23:41:01,361 - INFO -   ✗ No emails found
+2025-11-19 23:41:03,366 - INFO - 
+[68/464] (#68) Brooks, Houghton & Company, Inc.
+2025-11-19 23:41:03,367 - INFO - Searching for website...
+2025-11-19 23:41:03,536 - INFO -   ✗ No emails found
+2025-11-19 23:41:05,540 - INFO - 
+[69/464] (#69) Bryan Glass Securities, Inc.
+2025-11-19 23:41:05,541 - INFO - Searching for website...
+2025-11-19 23:41:05,724 - INFO -   ✗ No emails found
+2025-11-19 23:41:07,729 - INFO - 
+[70/464] (#70) Business Development Asia LLC
+2025-11-19 23:41:07,730 - INFO - Searching for website...
+2025-11-19 23:41:07,878 - INFO -   ✗ No emails found
+2025-11-19 23:41:09,883 - INFO - 
+[71/464] (#71) Butler, Chapman & Co. LLC
+2025-11-19 23:41:09,884 - INFO - Searching for website...
+2025-11-19 23:41:10,042 - INFO -   ✗ No emails found
+2025-11-19 23:41:12,047 - INFO - 
+[72/464] (#72) Cain Brothers & Company, LLC
+2025-11-19 23:41:12,047 - INFO - Searching for website...
+2025-11-19 23:41:12,247 - INFO -   ✗ No emails found
+2025-11-19 23:41:14,250 - INFO - 
+[73/464] (#73) Calgary Enterprises, Inc.
+2025-11-19 23:41:14,250 - INFO - Searching for website...
+2025-11-19 23:41:14,742 - INFO -   Guessed: https://calgaryenterprises.com
+2025-11-19 23:41:15,221 - INFO -   ✓ 3 emails: heard@calgaryenterprises.com, insalaco@calgaryenterprises.com, lester@calgaryenterprises.com
+2025-11-19 23:41:17,228 - INFO - 
+[74/464] (#74) Caliburn Venture Advisors LLC
+2025-11-19 23:41:17,229 - INFO - Searching for website...
+2025-11-19 23:41:17,427 - INFO -   ✗ No emails found
+2025-11-19 23:41:19,432 - INFO - 
+[75/464] (#75) CAMBIUM USA, Inc.
+2025-11-19 23:41:19,433 - INFO - Searching for website...
+2025-11-19 23:41:19,748 - INFO -   ✗ No emails found
+2025-11-19 23:41:21,751 - INFO - 
+============================================================
+2025-11-19 23:41:21,751 - INFO - Progress: 75/464
+2025-11-19 23:41:21,751 - INFO - Websites: 29 (38.7%)
+2025-11-19 23:41:21,751 - INFO - Emails: 10 (13.3%)
+2025-11-19 23:41:21,751 - INFO - Rate: 13.7/min | ETA: 28.4 min
+2025-11-19 23:41:21,751 - INFO - ============================================================
+
+2025-11-19 23:41:21,752 - INFO - 
+[76/464] (#76) Cambridge International Partners, Inc.
+2025-11-19 23:41:21,752 - INFO - Searching for website...
+2025-11-19 23:41:23,659 - INFO -   ✗ No emails found
+2025-11-19 23:41:25,664 - INFO - 
+[77/464] (#77) Cantor Fitzgerald, LP
+2025-11-19 23:41:25,665 - INFO - Searching for website...
+2025-11-19 23:41:25,884 - INFO -   ✗ No emails found
+2025-11-19 23:41:27,889 - INFO - 
+[78/464] (#78) Carriage Hill
+2025-11-19 23:41:27,890 - INFO - Searching for website...
+2025-11-19 23:41:28,234 - INFO -   Guessed: https://carriagehill.com
+2025-11-19 23:41:28,508 - INFO -   ✓ 1 emails: info@carriagehill.com
+2025-11-19 23:41:30,513 - INFO - 
+[79/464] (#79) Carver Cross Incorporated
+2025-11-19 23:41:30,514 - INFO - Searching for website...
+2025-11-19 23:41:30,672 - INFO -   ✗ No emails found
+2025-11-19 23:41:32,676 - INFO - 
+[80/464] (#80) Casesa Shapiro Group LLC
+2025-11-19 23:41:32,676 - INFO - Searching for website...
+2025-11-19 23:41:32,935 - INFO -   ✗ No emails found
+2025-11-19 23:41:34,941 - INFO - 
+[81/464] (#81) Casimir Capital L.P.
+2025-11-19 23:41:34,941 - INFO - Searching for website...
+2025-11-19 23:41:35,162 - INFO -   ✗ No emails found
+2025-11-19 23:41:37,167 - INFO - 
+[82/464] (#82) CastleOak Securities, L.P.
+2025-11-19 23:41:37,168 - INFO - Searching for website...
+2025-11-19 23:41:37,334 - INFO -   ✗ No emails found
+2025-11-19 23:41:39,337 - INFO - 
+[83/464] (#83) Centerboard Group
+2025-11-19 23:41:39,338 - INFO - Searching for website...
+2025-11-19 23:41:40,334 - INFO -   ✗ No emails found
+2025-11-19 23:41:42,337 - INFO - 
+[84/464] (#84) Centerview Partners LLC
+2025-11-19 23:41:42,338 - INFO - Searching for website...
+2025-11-19 23:41:44,625 - INFO -   Guessed: https://centerview.com
+2025-11-19 23:41:47,045 - INFO -   ✗ No emails found
+2025-11-19 23:41:49,047 - INFO - 
+[85/464] (#85) CFC Capital LLC
+2025-11-19 23:41:49,048 - INFO - Searching for website...
+2025-11-19 23:41:50,369 - INFO -   Guessed: https://cfc.com
+2025-11-19 23:41:51,452 - INFO -   ✓ 1 emails: ugraves@cfc.com
+2025-11-19 23:41:53,454 - INFO - 
+[86/464] (#86) Chardan Capital Markets, LLC
+2025-11-19 23:41:53,454 - INFO - Searching for website...
+2025-11-19 23:41:53,627 - INFO -   ✗ No emails found
+2025-11-19 23:41:55,630 - INFO - 
+[87/464] (#87) Charles Morgan Securities, Inc.
+2025-11-19 23:41:55,632 - INFO - Searching for website...
+2025-11-19 23:41:55,777 - INFO -   ✗ No emails found
+2025-11-19 23:41:57,779 - INFO - 
+[88/464] (#88) Charleston Capital Corp.
+2025-11-19 23:41:57,779 - INFO - Searching for website...
+2025-11-19 23:41:58,741 - INFO -   Guessed: https://charleston.com
+2025-11-19 23:41:59,725 - INFO -   ✓ 1 emails: advertise@charleston.com
+2025-11-19 23:42:01,728 - INFO - 
+[89/464] (#89) Chartered Capital Advisers, Inc.
+2025-11-19 23:42:01,729 - INFO - Searching for website...
+2025-11-19 23:42:01,914 - INFO -   ✗ No emails found
+2025-11-19 23:42:03,919 - INFO - 
+[90/464] (#90) Chartered Capital LLC
+2025-11-19 23:42:03,919 - INFO - Searching for website...
+2025-11-19 23:42:04,608 - INFO -   Guessed: https://chartered.com
+2025-11-19 23:42:04,980 - INFO -   ✓ 1 emails: royedwardmesser@gmail.com
+2025-11-19 23:42:06,981 - INFO - 
+[91/464] (#91) CHELA Technology Partners, LLC
+2025-11-19 23:42:06,982 - INFO - Searching for website...
+2025-11-19 23:42:07,137 - INFO -   ✗ No emails found
+2025-11-19 23:42:09,140 - INFO - 
+[92/464] (#92) Chestnut Hill Partners
+2025-11-19 23:42:09,140 - INFO - Searching for website...
+2025-11-19 23:42:09,492 - INFO -   Guessed: https://chestnuthill.com
+2025-11-19 23:42:09,629 - INFO -   ✓ 1 emails: support@epik.com
+2025-11-19 23:42:11,633 - INFO - 
+[93/464] (#93) Chiron Partners LLC
+2025-11-19 23:42:11,633 - INFO - Searching for website...
+2025-11-19 23:42:16,996 - INFO -   ✗ No emails found
+2025-11-19 23:42:19,000 - INFO - 
+[94/464] (#94) Christman, Peters & Madden
+2025-11-19 23:42:19,000 - INFO - Searching for website...
+2025-11-19 23:42:19,228 - INFO -   ✗ No emails found
+2025-11-19 23:42:21,233 - INFO - 
+[95/464] (#95) Cicerone Capital LLC
+2025-11-19 23:42:21,233 - INFO - Searching for website...
+2025-11-19 23:42:29,718 - INFO -   ✗ No emails found
+2025-11-19 23:42:31,722 - INFO - 
+[96/464] (#96) Clairfield International
+2025-11-19 23:42:31,723 - INFO - Searching for website...
+2025-11-19 23:42:33,913 - INFO -   Guessed: https://clairfieldinternational.com
+2025-11-19 23:42:36,304 - INFO -   ✗ No emails found
+2025-11-19 23:42:38,305 - INFO - 
+[97/464] (#97) CMET Finance Holdings, Inc.
+2025-11-19 23:42:38,306 - INFO - Searching for website...
+2025-11-19 23:42:38,455 - INFO -   ✗ No emails found
+2025-11-19 23:42:40,459 - INFO - 
+[98/464] (#98) Coady Diemar Partners, LLC
+2025-11-19 23:42:40,459 - INFO - Searching for website...
+2025-11-19 23:42:41,112 - INFO -   Guessed: https://coadydiemar.com
+2025-11-19 23:42:41,313 - INFO -   ✓ 3 emails: 2062d0a4929b45348643784b5cb39c36@sentry.wixpress.com, 605a7baede844d278b89dc95ae0a9123@sentry-next.wixpress.com, 8eb368c655b84e029ed79ad7a5c1718e@sentry.wixpress.com
+2025-11-19 23:42:43,315 - INFO - 
+[99/464] (#99) Cohen & Steers Capital Advisors, LLC
+2025-11-19 23:42:43,316 - INFO - Searching for website...
+2025-11-19 23:42:43,564 - INFO -   ✗ No emails found
+2025-11-19 23:42:45,570 - INFO - 
+[100/464] (#100) Colebrooke Capital, Inc.
+2025-11-19 23:42:45,570 - INFO - Searching for website...
+2025-11-19 23:42:45,994 - INFO -   ✗ No emails found
+2025-11-19 23:42:48,001 - INFO - 
+============================================================
+2025-11-19 23:42:48,002 - INFO - Progress: 100/464
+2025-11-19 23:42:48,002 - INFO - Websites: 37 (37.0%)
+2025-11-19 23:42:48,002 - INFO - Emails: 16 (16.0%)
+2025-11-19 23:42:48,002 - INFO - Rate: 14.5/min | ETA: 25.2 min
+2025-11-19 23:42:48,002 - INFO - ============================================================
+
+2025-11-19 23:42:48,002 - INFO - 
+[101/464] (#101) Coleman & Company Securities, Inc.
+2025-11-19 23:42:48,002 - INFO - Searching for website...
+2025-11-19 23:42:48,267 - INFO -   ✗ No emails found
+2025-11-19 23:42:50,271 - INFO - 
+[102/464] (#102) Collins Sivy
+2025-11-19 23:42:50,272 - INFO - Searching for website...
+2025-11-19 23:42:50,482 - INFO -   ✗ No emails found
+2025-11-19 23:42:52,487 - INFO - 
+[103/464] (#103) Columbia Strategy LLC
+2025-11-19 23:42:52,487 - INFO - Searching for website...
+2025-11-19 23:42:52,702 - INFO -   ✗ No emails found
+2025-11-19 23:42:54,705 - INFO - 
+[104/464] (#104) Commodore Funding Corp.
+2025-11-19 23:42:54,706 - INFO - Searching for website...
+2025-11-19 23:42:55,159 - INFO -   Guessed: https://commodorefunding.com
+2025-11-19 23:42:55,374 - INFO -   ✗ No emails found
+2025-11-19 23:42:57,379 - INFO - 
+[105/464] (#105) Compass Advisers Group, LLC
+2025-11-19 23:42:57,380 - INFO - Searching for website...
+2025-11-19 23:43:02,753 - INFO -   ✗ No emails found
+2025-11-19 23:43:04,758 - INFO - 
+[106/464] (#106) Compass Capital Group
+2025-11-19 23:43:04,759 - INFO - Searching for website...
+2025-11-19 23:43:05,194 - INFO -   Guessed: https://compass.com
+2025-11-19 23:43:05,981 - INFO -   ✓ 1 emails: press@compass.com
+2025-11-19 23:43:07,984 - INFO - 
+[107/464] (#107) Context Capital Group
+2025-11-19 23:43:07,984 - INFO - Searching for website...
+2025-11-19 23:43:08,792 - INFO -   ✗ No emails found
+2025-11-19 23:43:10,797 - INFO - 
+[108/464] (#108) Continental Advisory Services LLC
+2025-11-19 23:43:10,798 - INFO - Searching for website...
+2025-11-19 23:43:10,942 - INFO -   ✗ No emails found
+2025-11-19 23:43:12,947 - INFO - 
+[109/464] (#109) Conway Del Genio Gries & Co., LLC
+2025-11-19 23:43:12,947 - INFO - Searching for website...
+2025-11-19 23:43:13,098 - INFO -   ✗ No emails found
+2025-11-19 23:43:15,103 - INFO - 
+[110/464] (#110) Cora Capital Advisors, LLC
+2025-11-19 23:43:15,104 - INFO - Searching for website...
+2025-11-19 23:43:16,179 - INFO -   Guessed: https://coraadvisors.com
+2025-11-19 23:43:16,629 - INFO -   ✗ No emails found
+2025-11-19 23:43:18,635 - INFO - 
+[111/464] (#111) Corinthian Partners, L.L.C.
+2025-11-19 23:43:18,635 - INFO - Searching for website...
+2025-11-19 23:43:18,845 - INFO -   ✗ No emails found
+2025-11-19 23:43:20,850 - INFO - 
+[112/464] (#112) Corporate Universe, Inc. (OTCPK:COUV)
+2025-11-19 23:43:20,852 - INFO - Searching for website...
+2025-11-19 23:43:20,999 - INFO -   ✗ No emails found
+2025-11-19 23:43:23,003 - INFO - 
+[113/464] (#113) Cowen & Co., LLC
+2025-11-19 23:43:23,003 - INFO - Searching for website...
+2025-11-19 23:43:23,143 - INFO -   ✗ No emails found
+2025-11-19 23:43:25,146 - INFO - 
+[114/464] (#114) CRG Partners Group, LLC
+2025-11-19 23:43:25,146 - INFO - Searching for website...
+2025-11-19 23:43:29,204 - INFO -   ✗ No emails found
+2025-11-19 23:43:31,206 - INFO - 
+[115/464] (#115) Cromwell, Morgan
+2025-11-19 23:43:31,207 - INFO - Searching for website...
+2025-11-19 23:43:31,347 - INFO -   ✗ No emails found
+2025-11-19 23:43:33,350 - INFO - 
+[116/464] (#116) Cross Border Enterprises LLC
+2025-11-19 23:43:33,351 - INFO - Searching for website...
+2025-11-19 23:43:33,697 - INFO -   Guessed: https://crossborderenterprises.com
+2025-11-19 23:43:33,780 - INFO -   ✗ No emails found
+2025-11-19 23:43:35,783 - INFO - 
+[117/464] (#117) Crucible Capital Group, Inc.
+2025-11-19 23:43:35,783 - INFO - Searching for website...
+2025-11-19 23:43:42,411 - INFO -   Guessed: https://crucible.net
+2025-11-19 23:43:42,733 - INFO -   ✗ No emails found
+2025-11-19 23:43:44,735 - INFO - 
+[118/464] (#118) Crusader Financial Group, Inc.
+2025-11-19 23:43:44,735 - INFO - Searching for website...
+2025-11-19 23:43:45,248 - INFO -   Guessed: https://crusaderfinancial.com
+2025-11-19 23:43:45,430 - INFO -   ✓ 4 emails: 605a7baede844d278b89dc95ae0a9123@sentry-next.wixpress.com, 8c4075d5481d476e945486754f783364@sentry.io, c183baa23371454f99f417f6616b724d@sentry.wixpress.com, dd0a55ccb8124b9c9d938e3acf41f8aa@sentry.wixpress.com
+2025-11-19 23:43:47,434 - INFO - 
+[119/464] (#119) CSG Partners, LLC
+2025-11-19 23:43:47,434 - INFO - Searching for website...
+2025-11-19 23:43:48,306 - INFO -   Guessed: https://csg.net
+2025-11-19 23:43:48,468 - INFO -   ✓ 3 emails: 2062d0a4929b45348643784b5cb39c36@sentry.wixpress.com, 605a7baede844d278b89dc95ae0a9123@sentry-next.wixpress.com, info@csg.net
+2025-11-19 23:43:50,470 - INFO - 
+[120/464] (#120) Cue Capital
+2025-11-19 23:43:50,471 - INFO - Searching for website...
+2025-11-19 23:43:52,227 - INFO -   Guessed: https://cue.com
+2025-11-19 23:43:54,149 - INFO -   ✗ No emails found
+2025-11-19 23:43:56,152 - INFO - 
+[121/464] (#121) Cypress Associates LLC
+2025-11-19 23:43:56,152 - INFO - Searching for website...
+2025-11-19 23:43:56,441 - INFO -   Guessed: https://cypressassociates.com
+2025-11-19 23:43:56,648 - INFO -   ✗ No emails found
+2025-11-19 23:43:58,653 - INFO - 
+[122/464] (#122) D.H. Blair Investment Banking Corp.
+2025-11-19 23:43:58,653 - INFO - Searching for website...
+2025-11-19 23:43:58,797 - INFO -   ✗ No emails found
+2025-11-19 23:44:00,799 - INFO - 
+[123/464] (#123) Dahlman Rose & Company, LLC
+2025-11-19 23:44:00,800 - INFO - Searching for website...
+2025-11-19 23:44:00,992 - INFO -   ✗ No emails found
+2025-11-19 23:44:02,997 - INFO - 
+[124/464] (#124) Danford Capital Group
+2025-11-19 23:44:02,998 - INFO - Searching for website...
+2025-11-19 23:44:03,998 - INFO -   Guessed: https://danford.net
+2025-11-19 23:44:04,481 - INFO -   ✗ No emails found
+2025-11-19 23:44:06,486 - INFO - 
+[125/464] (#125) Daroth Capital LLC
+2025-11-19 23:44:06,487 - INFO - Searching for website...
+2025-11-19 23:44:06,884 - INFO -   Guessed: https://daroth.com
+2025-11-19 23:44:07,063 - INFO -   ✓ 1 emails: 605a7baede844d278b89dc95ae0a9123@sentry-next.wixpress.com
+2025-11-19 23:44:09,066 - INFO - 
+============================================================
+2025-11-19 23:44:09,066 - INFO - Progress: 125/464
+2025-11-19 23:44:09,066 - INFO - Websites: 48 (38.4%)
+2025-11-19 23:44:09,066 - INFO - Emails: 20 (16.0%)
+2025-11-19 23:44:09,067 - INFO - Rate: 15.1/min | ETA: 22.4 min
+2025-11-19 23:44:09,067 - INFO - ============================================================
+
+2025-11-19 23:44:09,067 - INFO - 
+[126/464] (#126) Das Consulting LLC
+2025-11-19 23:44:09,067 - INFO - Searching for website...
+2025-11-19 23:44:09,327 - INFO -   ✗ No emails found
+2025-11-19 23:44:11,331 - INFO - 
+[127/464] (#127) David Blech & Company Incorporated
+2025-11-19 23:44:11,331 - INFO - Searching for website...
+2025-11-19 23:44:11,536 - INFO -   ✗ No emails found
+2025-11-19 23:44:13,540 - INFO - 
+[128/464] (#128) David N. Deutsch & Co., Inc.
+2025-11-19 23:44:13,540 - INFO - Searching for website...
+2025-11-19 23:44:13,683 - INFO -   ✗ No emails found
+2025-11-19 23:44:15,687 - INFO - 
+[129/464] (#129) DDA & Company, LLC
+2025-11-19 23:44:15,687 - INFO - Searching for website...
+2025-11-19 23:44:17,782 - INFO -   Guessed: https://ddacompany.com
+2025-11-19 23:44:20,467 - INFO -   ✗ No emails found
+2025-11-19 23:44:22,468 - INFO - 
+[130/464] (#130) DDW Partners
+2025-11-19 23:44:22,468 - INFO - Searching for website...
+2025-11-19 23:44:25,823 - INFO -   Guessed: https://ddw.net
+2025-11-19 23:44:30,838 - INFO -   ✓ 1 emails: info@ddw.net
+2025-11-19 23:44:32,845 - INFO - 
+[131/464] (#131) Delaware Bay Company, The
+2025-11-19 23:44:32,846 - INFO - Searching for website...
+2025-11-19 23:44:33,056 - INFO -   ✗ No emails found
+2025-11-19 23:44:35,060 - INFO - 
+[132/464] (#132) DeSilva & Phillips, LLC
+2025-11-19 23:44:35,060 - INFO - Searching for website...
+2025-11-19 23:44:35,429 - INFO -   ✗ No emails found
+2025-11-19 23:44:37,435 - INFO - 
+[133/464] (#133) Deucalion Advisors, LLC
+2025-11-19 23:44:37,436 - INFO - Searching for website...
+2025-11-19 23:44:41,030 - INFO -   ✗ No emails found
+2025-11-19 23:44:43,035 - INFO - 
+[134/464] (#134) Devon Value Advisers
+2025-11-19 23:44:43,036 - INFO - Searching for website...
+2025-11-19 23:44:43,252 - INFO -   ✗ No emails found
+2025-11-19 23:44:45,256 - INFO - 
+[135/464] (#135) DG Investment Bank
+2025-11-19 23:44:45,257 - INFO - Searching for website...
+2025-11-19 23:44:45,388 - INFO -   ✗ No emails found
+2025-11-19 23:44:47,392 - INFO - 
+[136/464] (#136) Diamond Edge Capital Partners, LLC
+2025-11-19 23:44:47,392 - INFO - Searching for website...
+2025-11-19 23:44:47,790 - INFO -   Guessed: https://diamondedge.com
+2025-11-19 23:44:48,047 - INFO -   ✗ No emails found
+2025-11-19 23:44:50,048 - INFO - 
+[137/464] (#137) Diaz & Altschul Group LLC
+2025-11-19 23:44:50,049 - INFO - Searching for website...
+2025-11-19 23:44:50,242 - INFO -   ✗ No emails found
+2025-11-19 23:44:52,248 - INFO - 
+[138/464] (#138) Dinosaur Securities, LLC
+2025-11-19 23:44:52,249 - INFO - Searching for website...
+2025-11-19 23:44:52,431 - INFO -   ✗ No emails found
+2025-11-19 23:44:54,434 - INFO - 
+[139/464] (#139) Divine Capital Markets LLC
+2025-11-19 23:44:54,434 - INFO - Searching for website...
+2025-11-19 23:44:54,656 - INFO -   ✗ No emails found
+2025-11-19 23:44:56,660 - INFO - 
+[140/464] (#140) Dome Securities Corp.
+2025-11-19 23:44:56,660 - INFO - Searching for website...
+2025-11-19 23:44:56,900 - INFO -   ✗ No emails found
+2025-11-19 23:44:58,905 - INFO - 
+[141/464] (#141) Dominick & Dominick LLC
+2025-11-19 23:44:58,905 - INFO - Searching for website...
+2025-11-19 23:44:59,091 - INFO -   ✗ No emails found
+2025-11-19 23:45:01,095 - INFO - 
+[142/464] (#142) Dooley Associates, LLC
+2025-11-19 23:45:01,095 - INFO - Searching for website...
+2025-11-19 23:45:11,464 - INFO -   ✗ No emails found
+2025-11-19 23:45:13,467 - INFO - 
+[143/464] (#143) Drake & Co. Inc.
+2025-11-19 23:45:13,468 - INFO - Searching for website...
+2025-11-19 23:45:13,796 - INFO -   ✗ No emails found
+2025-11-19 23:45:15,802 - INFO - 
+[144/464] (#144) Duff & Phelps Corporation (NYSE:DUF)
+2025-11-19 23:45:15,802 - INFO - Searching for website...
+2025-11-19 23:45:16,069 - INFO -   ✗ No emails found
+2025-11-19 23:45:18,075 - INFO - 
+[145/464] (#145) Durham Capital Corporation
+2025-11-19 23:45:18,075 - INFO - Searching for website...
+2025-11-19 23:45:18,343 - INFO -   ✗ No emails found
+2025-11-19 23:45:20,345 - INFO - 
+[146/464] (#146) Dynamica, Inc.
+2025-11-19 23:45:20,346 - INFO - Searching for website...
+2025-11-19 23:45:20,786 - INFO -   Guessed: https://dynamica.com
+2025-11-19 23:45:20,929 - INFO -   ✗ No emails found
+2025-11-19 23:45:22,933 - INFO - 
+[147/464] (#147) DZ Financial Markets LLC
+2025-11-19 23:45:22,933 - INFO - Searching for website...
+2025-11-19 23:45:23,070 - INFO -   ✗ No emails found
+2025-11-19 23:45:25,075 - INFO - 
+[148/464] (#148) e-bitda, LLC
+2025-11-19 23:45:25,076 - INFO - Searching for website...
+2025-11-19 23:45:26,364 - INFO -   ✗ No emails found
+2025-11-19 23:45:28,375 - INFO - 
+[149/464] (#149) EA Capital, LLC
+2025-11-19 23:45:28,375 - INFO - Searching for website...
+2025-11-19 23:45:28,803 - INFO -   Guessed: https://ea.com
+2025-11-19 23:45:29,336 - INFO -   ✗ No emails found
+2025-11-19 23:45:31,340 - INFO - 
+[150/464] (#150) East Wind Advisors, LLC
+2025-11-19 23:45:31,341 - INFO - Searching for website...
+2025-11-19 23:45:31,790 - INFO -   Guessed: https://eastwindadvisors.com
+2025-11-19 23:45:32,162 - INFO -   ✓ 1 emails: info@eastwindadvisors.com
+2025-11-19 23:45:34,168 - INFO - 
+============================================================
+2025-11-19 23:45:34,168 - INFO - Progress: 150/464
+2025-11-19 23:45:34,168 - INFO - Websites: 54 (36.0%)
+2025-11-19 23:45:34,168 - INFO - Emails: 22 (14.7%)
+2025-11-19 23:45:34,168 - INFO - Rate: 15.5/min | ETA: 20.3 min
+2025-11-19 23:45:34,168 - INFO - ============================================================
+
+2025-11-19 23:45:34,169 - INFO - 
+[151/464] (#151) Edgemont Capital Partners, L.P.
+2025-11-19 23:45:34,169 - INFO - Searching for website...
+2025-11-19 23:45:34,378 - INFO -   ✗ No emails found
+2025-11-19 23:45:36,382 - INFO - 
+[152/464] (#152) Edward Andrews Group, Inc., The
+2025-11-19 23:45:36,383 - INFO - Searching for website...
+2025-11-19 23:45:36,558 - INFO -   ✗ No emails found
+2025-11-19 23:45:38,563 - INFO - 
+[153/464] (#153) EGS Securities Corp.
+2025-11-19 23:45:38,563 - INFO - Searching for website...
+2025-11-19 23:45:38,688 - INFO -   ✗ No emails found
+2025-11-19 23:45:40,694 - INFO - 
+[154/464] (#154) Elben, LLC
+2025-11-19 23:45:40,694 - INFO - Searching for website...
+2025-11-19 23:45:41,044 - INFO -   ✗ No emails found
+2025-11-19 23:45:43,046 - INFO - 
+[155/464] (#155) Elixir Advisors
+2025-11-19 23:45:43,046 - INFO - Searching for website...
+2025-11-19 23:45:48,396 - INFO -   ✗ No emails found
+2025-11-19 23:45:50,402 - INFO - 
+[156/464] (#156) Enclave Capital LLC
+2025-11-19 23:45:50,402 - INFO - Searching for website...
+2025-11-19 23:45:51,080 - INFO -   Guessed: https://enclave.com
+2025-11-19 23:45:51,492 - INFO -   ✗ No emails found
+2025-11-19 23:45:53,496 - INFO - 
+[157/464] (#157) ETICO Capital LLC
+2025-11-19 23:45:53,497 - INFO - Searching for website...
+2025-11-19 23:45:54,124 - INFO -   Guessed: https://etico.net
+2025-11-19 23:45:54,565 - INFO -   ✗ No emails found
+2025-11-19 23:45:56,567 - INFO - 
+[158/464] (#158) Etkin & Company, Incorporated
+2025-11-19 23:45:56,567 - INFO - Searching for website...
+2025-11-19 23:45:56,721 - INFO -   ✗ No emails found
+2025-11-19 23:45:58,724 - INFO - 
+[159/464] (#159) Etradex, Corp.
+2025-11-19 23:45:58,724 - INFO - Searching for website...
+2025-11-19 23:45:58,996 - INFO -   ✗ No emails found
+2025-11-19 23:46:01,000 - INFO - 
+[160/464] (#160) Eureka Capital Markets, LLC
+2025-11-19 23:46:01,000 - INFO - Searching for website...
+2025-11-19 23:46:01,229 - INFO -   ✗ No emails found
+2025-11-19 23:46:03,234 - INFO - 
+[161/464] (#161) EuroConsult, Inc.
+2025-11-19 23:46:03,235 - INFO - Searching for website...
+2025-11-19 23:46:03,892 - INFO -   ✗ No emails found
+2025-11-19 23:46:05,894 - INFO - 
+[162/464] (#162) European American Advisors, Inc.
+2025-11-19 23:46:05,894 - INFO - Searching for website...
+2025-11-19 23:46:06,056 - INFO -   ✗ No emails found
+2025-11-19 23:46:08,057 - INFO - 
+[163/464] (#163) Evercore Partners Inc. (NYSE:EVR)
+2025-11-19 23:46:08,058 - INFO - Searching for website...
+2025-11-19 23:46:08,314 - INFO -   ✗ No emails found
+2025-11-19 23:46:10,319 - INFO - 
+[164/464] (#164) Excel Partners Holdings, LLC
+2025-11-19 23:46:10,320 - INFO - Searching for website...
+2025-11-19 23:46:10,604 - INFO -   ✗ No emails found
+2025-11-19 23:46:12,607 - INFO - 
+[165/464] (#165) Fieldstone Private Capital Group, Inc.
+2025-11-19 23:46:12,608 - INFO - Searching for website...
+2025-11-19 23:46:12,759 - INFO -   ✗ No emails found
+2025-11-19 23:46:14,761 - INFO - 
+[166/464] (#166) FinanceNYC, LLC
+2025-11-19 23:46:14,761 - INFO - Searching for website...
+2025-11-19 23:46:14,977 - INFO -   ✗ No emails found
+2025-11-19 23:46:16,979 - INFO - 
+[167/464] (#167) Financo, Inc.
+2025-11-19 23:46:16,980 - INFO - Searching for website...
+2025-11-19 23:46:22,596 - INFO -   ✗ No emails found
+2025-11-19 23:46:24,601 - INFO - 
+[168/464] (#168) First Cambridge Securities Corporation
+2025-11-19 23:46:24,602 - INFO - Searching for website...
+2025-11-19 23:46:24,737 - INFO -   ✗ No emails found
+2025-11-19 23:46:26,741 - INFO - 
+[169/464] (#169) First Equity Capital Securities, Inc.
+2025-11-19 23:46:26,741 - INFO - Searching for website...
+2025-11-19 23:46:32,016 - INFO -   ✗ No emails found
+2025-11-19 23:46:34,021 - INFO - 
+[170/464] (#170) First Metropolitan Securities Inc.
+2025-11-19 23:46:34,021 - INFO - Searching for website...
+2025-11-19 23:46:34,177 - INFO -   ✗ No emails found
+2025-11-19 23:46:36,183 - INFO - 
+[171/464] (#171) First Wall Street Capital
+2025-11-19 23:46:36,183 - INFO - Searching for website...
+2025-11-19 23:46:38,583 - INFO -   Guessed: https://firstwallstreet.net
+2025-11-19 23:46:41,441 - INFO -   ✓ 2 emails: kdunham@firstwallstreetreno.com, ldimarco@firstwallstreetreno.com
+2025-11-19 23:46:43,445 - INFO - 
+[172/464] (#172) Five Prime Advisors, LLC
+2025-11-19 23:46:43,446 - INFO - Searching for website...
+2025-11-19 23:46:43,854 - INFO -   Guessed: https://fiveprimeadvisors.com
+2025-11-19 23:46:43,963 - INFO -   ✓ 2 emails: carchibald@fiveprimeadvisors.com, rking@fiveprimeadvisors.com
+2025-11-19 23:46:45,967 - INFO - 
+[173/464] (#173) Foros Group LLC
+2025-11-19 23:46:45,968 - INFO - Searching for website...
+2025-11-19 23:46:46,351 - INFO -   Guessed: https://foros.com
+2025-11-19 23:46:46,927 - INFO -   ✓ 5 emails: elzbeta@foros.lt, info@foros.com, juris@foros.lv, vaclovas@foros.lt, vitalijus@foros.lt
+2025-11-19 23:46:48,931 - INFO - 
+[174/464] (#174) Foundation Ventures, LLC
+2025-11-19 23:46:48,932 - INFO - Searching for website...
+2025-11-19 23:46:49,384 - INFO -   Guessed: https://foundationventures.com
+2025-11-19 23:46:49,523 - INFO -   ✓ 1 emails: info@foundationventures.com
+2025-11-19 23:46:51,526 - INFO - 
+[175/464] (#175) Franklin Hamilton LLC
+2025-11-19 23:46:51,527 - INFO - Searching for website...
+2025-11-19 23:46:52,001 - INFO -   Guessed: https://franklinhamilton.com
+2025-11-19 23:46:52,270 - INFO -   ✗ No emails found
+2025-11-19 23:46:54,275 - INFO - 
+============================================================
+2025-11-19 23:46:54,276 - INFO - Progress: 175/464
+2025-11-19 23:46:54,276 - INFO - Websites: 61 (34.9%)
+2025-11-19 23:46:54,276 - INFO - Emails: 26 (14.9%)
+2025-11-19 23:46:54,276 - INFO - Rate: 15.9/min | ETA: 18.2 min
+2025-11-19 23:46:54,276 - INFO - ============================================================
+
+2025-11-19 23:46:54,276 - INFO - 
+[176/464] (#176) Fredericks Michael & Co.
+2025-11-19 23:46:54,276 - INFO - Searching for website...
+2025-11-19 23:46:54,414 - INFO -   ✗ No emails found
+2025-11-19 23:46:56,417 - INFO - 
+[177/464] (#177) Further Lane Securities L.P.
+2025-11-19 23:46:56,417 - INFO - Searching for website...
+2025-11-19 23:46:56,567 - INFO -   ✗ No emails found
+2025-11-19 23:46:58,572 - INFO - 
+[178/464] (#178) G.C. Andersen Partners, LLC
+2025-11-19 23:46:58,573 - INFO - Searching for website...
+2025-11-19 23:46:58,827 - INFO -   ✗ No emails found
+2025-11-19 23:47:00,831 - INFO - 
+[179/464] (#179) Galatioto Sports Partners LLC
+2025-11-19 23:47:00,831 - INFO - Searching for website...
+2025-11-19 23:47:00,995 - INFO -   ✗ No emails found
+2025-11-19 23:47:02,999 - INFO - 
+[180/464] (#180) Galileo Global Advisors LLC
+2025-11-19 23:47:02,999 - INFO - Searching for website...
+2025-11-19 23:47:03,382 - INFO -   ✗ No emails found
+2025-11-19 23:47:05,388 - INFO - 
+[181/464] (#181) Gary Stevens & Co.
+2025-11-19 23:47:05,388 - INFO - Searching for website...
+2025-11-19 23:47:05,547 - INFO -   ✗ No emails found
+2025-11-19 23:47:07,552 - INFO - 
+[182/464] (#182) Gelband & Company
+2025-11-19 23:47:07,553 - INFO - Searching for website...
+2025-11-19 23:47:07,721 - INFO -   ✗ No emails found
+2025-11-19 23:47:09,725 - INFO - 
+[183/464] (#183) Geller Biopharm, Inc.
+2025-11-19 23:47:09,725 - INFO - Searching for website...
+2025-11-19 23:47:14,967 - INFO -   ✗ No emails found
+2025-11-19 23:47:16,973 - INFO - 
+[184/464] (#184) GH Venture Partners, LLC
+2025-11-19 23:47:16,973 - INFO - Searching for website...
+2025-11-19 23:47:22,165 - INFO -   ✗ No emails found
+2025-11-19 23:47:24,168 - INFO - 
+[185/464] (#185) Gilford Securities Incorporated
+2025-11-19 23:47:24,169 - INFO - Searching for website...
+2025-11-19 23:47:24,310 - INFO -   ✗ No emails found
+2025-11-19 23:47:26,315 - INFO - 
+[186/464] (#186) GLC Advisors & Co., LLC
+2025-11-19 23:47:26,316 - INFO - Searching for website...
+2025-11-19 23:47:59,819 - INFO -   ✗ No emails found
+2025-11-19 23:48:01,825 - INFO - 
+[187/464] (#187) Gleacher & Company, Inc (NasdaqGS:GLCH)
+2025-11-19 23:48:01,826 - INFO - Searching for website...
+2025-11-19 23:48:01,971 - INFO -   ✗ No emails found
+2025-11-19 23:51:54,847 - INFO - Processing 5 companies...
+2025-11-19 23:51:54,848 - INFO - Delay: 2.0s between requests
+2025-11-19 23:51:54,848 - INFO - 
+[1/5] (#1) Achelous Partners, LLC
+2025-11-19 23:51:54,848 - INFO - Searching for website...
+2025-11-19 23:51:55,149 - INFO -   Guessed: https://achelous.com
+2025-11-19 23:51:55,433 - INFO -   ✓ 1 emails: eric.zitter@achelous.com
+2025-11-19 23:51:57,434 - INFO - 
+[2/5] (#2) Luma Partners
+2025-11-19 23:51:57,434 - INFO - Searching for website...
+2025-11-19 23:51:57,800 - INFO -   Guessed: https://luma.com
+2025-11-19 23:51:58,073 - INFO -   ✗ No emails found
+2025-11-19 23:52:00,077 - INFO - 
+[3/5] (#3) Bankers Capital International
+2025-11-19 23:52:00,078 - INFO - Searching for website...
+2025-11-19 23:52:00,165 - INFO -   ✗ No emails found
+2025-11-19 23:52:02,168 - INFO - 
+[4/5] (#4) Mid Cap Advisors
+2025-11-19 23:52:02,169 - INFO - Searching for website...
+2025-11-19 23:52:02,643 - INFO -   Guessed: https://midcapadvisors.com
+2025-11-19 23:52:03,358 - INFO -   ✓ 1 emails: john.poppe@midcapadvisors.com
+2025-11-19 23:52:05,363 - INFO - 
+[5/5] (#5) Two Roads Advisors
+2025-11-19 23:52:05,364 - INFO - Searching for website...
+2025-11-19 23:52:05,596 - INFO -   Guessed: https://tworoadsadvisors.com
+2025-11-19 23:52:05,696 - INFO -   ✓ 8 emails: info@tworoadsadvisors.com, john@tworoadsadvisors.com, josef@tworoadsadvisors.com, kevin@tworoadsadvisors.com, matt@tworoadsadvisors.com, mike@wpcapadvisors.com, nate@tworoadsadvisors.com, rob@tworoadsadvisors.com
+2025-11-19 23:52:07,703 - INFO - 
+============================================================
+2025-11-19 23:52:07,703 - INFO - COMPLETE!
+2025-11-19 23:52:07,704 - INFO - ============================================================
+2025-11-19 23:52:07,704 - INFO - Companies: 5
+2025-11-19 23:52:07,704 - INFO - Websites found: 4 (80.0%)
+2025-11-19 23:52:07,704 - INFO - Emails found: 3 (60.0%)
+2025-11-19 23:52:07,704 - INFO - Total emails: 10
+2025-11-19 23:52:07,704 - INFO - Time: 0.2 minutes
+2025-11-19 23:52:07,704 - INFO - Results saved to: results.csv
+2025-11-19 23:54:54,612 - INFO - Processing 464 companies...
+2025-11-19 23:54:54,614 - INFO - Delay: 2.0s between requests
+2025-11-19 23:54:54,614 - INFO - 
+[1/464] (#1) Achelous Partners, LLC
+2025-11-19 23:54:54,614 - INFO - Searching for website...
+2025-11-19 23:54:54,849 - INFO -   Guessed: https://achelous.com
+2025-11-19 23:54:54,980 - INFO -   ✓ 1 emails: eric.zitter@achelous.com
+2025-11-19 23:54:56,985 - INFO - 
+[2/464] (#2) Luma Partners
+2025-11-19 23:54:56,985 - INFO - Searching for website...
+2025-11-19 23:54:57,294 - INFO -   Guessed: https://luma.com
+2025-11-19 23:54:57,577 - INFO -   ✗ No emails found
+2025-11-19 23:54:59,582 - INFO - 
+[3/464] (#3) Bankers Capital International
+2025-11-19 23:54:59,583 - INFO - Searching for website...
+2025-11-19 23:54:59,760 - INFO -   ✗ No emails found
+2025-11-19 23:55:01,763 - INFO - 
+[4/464] (#4) Mid Cap Advisors
+2025-11-19 23:55:01,763 - INFO - Searching for website...
+2025-11-19 23:55:02,239 - INFO -   Guessed: https://midcapadvisors.com
+2025-11-19 23:55:02,684 - INFO -   ✓ 1 emails: john.poppe@midcapadvisors.com
+2025-11-19 23:55:04,688 - INFO - 
+[5/464] (#5) Two Roads Advisors
+2025-11-19 23:55:04,688 - INFO - Searching for website...
+2025-11-19 23:55:04,893 - INFO -   Guessed: https://tworoadsadvisors.com
+2025-11-19 23:55:04,997 - INFO -   ✓ 8 emails: info@tworoadsadvisors.com, john@tworoadsadvisors.com, josef@tworoadsadvisors.com, kevin@tworoadsadvisors.com, matt@tworoadsadvisors.com, mike@wpcapadvisors.com, nate@tworoadsadvisors.com, rob@tworoadsadvisors.com
+2025-11-19 23:55:07,000 - INFO - 
+[6/464] (#6) Oberon Securities
+2025-11-19 23:55:07,000 - INFO - Searching for website...
+2025-11-19 23:55:10,619 - INFO -   Guessed: https://oberonsecurities.com
+2025-11-19 23:55:21,275 - INFO -   ✓ 2 emails: info@oberonsecurities.com, your@email.com
+2025-11-19 23:55:23,279 - INFO - 
+[7/464] (#7) Corporate Fuel
+2025-11-19 23:55:23,280 - INFO - Searching for website...
+2025-11-19 23:55:23,817 - INFO -   Guessed: https://corporatefuel.com
+2025-11-19 23:55:24,787 - INFO -   ✗ No emails found
+2025-11-19 23:55:26,791 - INFO - 
+[8/464] (#8) TM Capital
+2025-11-19 23:55:26,791 - INFO - Searching for website...
+2025-11-19 23:55:27,799 - INFO -   Guessed: https://tm.com
+2025-11-19 23:55:28,909 - INFO -   ✗ No emails found
+2025-11-19 23:55:30,915 - INFO - 
+[9/464] (#9) Cypress Associates
+2025-11-19 23:55:30,915 - INFO - Searching for website...
+2025-11-19 23:55:31,256 - INFO -   Guessed: https://cypressassociates.com
+2025-11-19 23:55:31,457 - INFO -   ✗ No emails found
+2025-11-19 23:55:33,462 - INFO - 
+[10/464] (#10) Triangle Capital
+2025-11-19 23:55:33,463 - INFO - Searching for website...
+2025-11-19 23:55:33,916 - INFO -   ✗ No emails found
+2025-11-19 23:55:35,917 - INFO - 
+[11/464] (#11) Scott-Macon
+2025-11-19 23:55:35,918 - INFO - Searching for website...
+2025-11-19 23:55:36,283 - INFO -   ✗ No emails found
+2025-11-19 23:55:38,288 - INFO - 
+[12/464] (#12) Pickwick Capital Partners
+2025-11-19 23:55:38,289 - INFO - Searching for website...
+2025-11-19 23:55:38,836 - INFO -   ✗ No emails found
+2025-11-19 23:55:40,841 - INFO - 
+[13/464] (#13) Young America Capital
+2025-11-19 23:55:40,842 - INFO - Searching for website...
+2025-11-19 23:55:51,087 - INFO -   ✗ No emails found
+2025-11-19 23:55:53,091 - INFO - 
+[14/464] (#14) Republic Capital Group
+2025-11-19 23:55:53,092 - INFO - Searching for website...
+2025-11-19 23:55:53,458 - INFO -   Guessed: https://republic.com
+2025-11-19 23:55:54,308 - INFO -   ✓ 3 emails: investors@republic.co, issuers@republic.co, team@republic.co
+2025-11-19 23:55:56,312 - INFO - 
+[15/464] (#15) Berkery Noyes
+2025-11-19 23:55:56,312 - INFO - Searching for website...
+2025-11-19 23:55:58,554 - INFO -   Guessed: https://berkerynoyes.com
+2025-11-19 23:56:09,088 - INFO -   ✗ No emails found
+2025-11-19 23:56:11,094 - INFO - 
+[16/464] (#16) Coview Capital
+2025-11-19 23:56:11,094 - INFO - Searching for website...
+2025-11-19 23:56:11,455 - INFO -   Guessed: https://coview.com
+2025-11-19 23:56:11,852 - INFO -   ✗ No emails found
+2025-11-19 23:56:13,856 - INFO - 
+[17/464] (#17) TerraNova Capital Partners
+2025-11-19 23:56:13,856 - INFO - Searching for website...
+2025-11-19 23:56:14,144 - INFO -   Guessed: https://terranova.net
+2025-11-19 23:56:14,335 - INFO -   ✓ 2 emails: Billing@TerraNova.Net, Support@TerraNova.Net
+2025-11-19 23:56:16,340 - INFO - 
+[18/464] (#18) Aleutian Capital
+2025-11-19 23:56:16,341 - INFO - Searching for website...
+2025-11-19 23:56:16,981 - INFO -   Guessed: https://aleutian.com
+2025-11-19 23:56:17,481 - INFO -   ✗ No emails found
+2025-11-19 23:56:19,486 - INFO - 
+[19/464] (#19) Bentley Associates
+2025-11-19 23:56:19,487 - INFO - Searching for website...
+2025-11-19 23:56:22,888 - INFO -   Guessed: https://bentleyassociates.com
+2025-11-19 23:56:29,205 - INFO -   ✗ No emails found
+2025-11-19 23:56:31,211 - INFO - 
+[20/464] (#20) Aegis Energy
+2025-11-19 23:56:31,211 - INFO - Searching for website...
+2025-11-19 23:56:39,223 - INFO -   Guessed: https://aegisenergy.com
+2025-11-19 23:56:40,206 - INFO -   ✗ No emails found
+2025-11-19 23:56:42,212 - INFO - 
+[21/464] (#21) Agile Equity
+2025-11-19 23:56:42,212 - INFO - Searching for website...
+2025-11-19 23:56:42,578 - INFO -   ✗ No emails found
+2025-11-19 23:56:44,583 - INFO - 
+[22/464] (#22) AGM Partners LLC
+2025-11-19 23:56:44,584 - INFO - Searching for website...
+2025-11-19 23:56:45,530 - INFO -   ✗ No emails found
+2025-11-19 23:56:47,534 - INFO - 
+[23/464] (#23) Akin Bay Company LLC
+2025-11-19 23:56:47,535 - INFO - Searching for website...
+2025-11-19 23:56:47,728 - INFO -   ✗ No emails found
+2025-11-19 23:56:49,729 - INFO - 
+[24/464] (#24) Allen Holding Inc.
+2025-11-19 23:56:49,729 - INFO - Searching for website...
+2025-11-19 23:56:50,234 - INFO -   Guessed: https://allenholding.com
+2025-11-19 23:56:50,489 - INFO -   ✗ No emails found
+2025-11-19 23:56:52,494 - INFO - 
+[25/464] (#25) Alliance Capital Partners, Inc.
+2025-11-19 23:56:52,494 - INFO - Searching for website...
+2025-11-19 23:56:53,084 - INFO -   Guessed: https://alliance.com
+2025-11-19 23:56:53,772 - INFO -   ✓ 1 emails: info@alliance.com
+2025-11-19 23:56:55,777 - INFO - 
+============================================================
+2025-11-19 23:56:55,778 - INFO - Progress: 25/464
+2025-11-19 23:56:55,778 - INFO - Websites: 17 (68.0%)
+2025-11-19 23:56:55,778 - INFO - Emails: 7 (28.0%)
+2025-11-19 23:56:55,778 - INFO - Rate: 12.4/min | ETA: 35.5 min
+2025-11-19 23:56:55,778 - INFO - ============================================================
+
+2025-11-19 23:56:55,778 - INFO - 
+[26/464] (#26) Allomet Partners LLC
+2025-11-19 23:56:55,778 - INFO - Searching for website...
+2025-11-19 23:56:56,563 - INFO -   ✗ No emails found
+2025-11-19 23:56:58,568 - INFO - 
+[27/464] (#27) Alpha Capital Corporation
+2025-11-19 23:56:58,569 - INFO - Searching for website...
+2025-11-19 23:56:58,752 - INFO -   ✗ No emails found
+2025-11-19 23:57:00,755 - INFO - 
+[28/464] (#28) Alpine Capital Group
+2025-11-19 23:57:00,755 - INFO - Searching for website...
+2025-11-19 23:57:06,060 - INFO -   ✗ No emails found
+2025-11-19 23:57:08,064 - INFO - 
+[29/464] (#29) Alternative Capital Partners
+2025-11-19 23:57:08,065 - INFO - Searching for website...
+2025-11-19 23:57:08,627 - INFO -   ✗ No emails found
+2025-11-19 23:57:10,632 - INFO - 
+[30/464] (#30) AMA Capital Partners LLC
+2025-11-19 23:57:10,633 - INFO - Searching for website...
+2025-11-19 23:57:12,595 - INFO -   Guessed: https://ama.com
+2025-11-19 23:57:13,590 - INFO -   ✓ 1 emails: admin@telepathy.com
+2025-11-19 23:57:15,595 - INFO - 
+[31/464] (#31) AmerAsia Capital Partners, LLC
+2025-11-19 23:57:15,596 - INFO - Searching for website...
+2025-11-19 23:57:16,027 - INFO -   ✗ No emails found
+2025-11-19 23:57:18,032 - INFO - 
+[32/464] (#32) American Corporate Services. Inc.
+2025-11-19 23:57:18,033 - INFO - Searching for website...
+2025-11-19 23:57:18,230 - INFO -   ✗ No emails found
+2025-11-19 23:57:20,236 - INFO - 
+[33/464] (#33) American Medtech Advisors LLC
+2025-11-19 23:57:20,236 - INFO - Searching for website...
+2025-11-19 23:57:20,426 - INFO -   ✗ No emails found
+2025-11-19 23:57:22,431 - INFO - 
+[34/464] (#34) Andrew, Alexander, Wise, & Company
+2025-11-19 23:57:22,432 - INFO - Searching for website...
+2025-11-19 23:57:22,592 - INFO -   ✗ No emails found
+2025-11-19 23:57:24,596 - INFO - 
+[35/464] (#35) Anniston Capital, Inc.
+2025-11-19 23:57:24,597 - INFO - Searching for website...
+2025-11-19 23:57:25,100 - INFO -   Guessed: https://anniston.com
+2025-11-19 23:57:25,430 - INFO -   ✗ No emails found
+2025-11-19 23:57:27,433 - INFO - 
+[36/464] (#36) Array Capital, LLC
+2025-11-19 23:57:27,434 - INFO - Searching for website...
+2025-11-19 23:57:27,665 - INFO -   Guessed: https://array.com
+2025-11-19 23:57:27,716 - INFO -   ✗ No emails found
+2025-11-19 23:57:29,722 - INFO - 
+[37/464] (#37) Arview Holdings, Inc.
+2025-11-19 23:57:29,722 - INFO - Searching for website...
+2025-11-19 23:57:31,652 - INFO -   Guessed: https://arviewholdings.com
+2025-11-19 23:57:32,174 - INFO -   ✗ No emails found
+2025-11-19 23:57:34,178 - INFO - 
+[38/464] (#38) Asante Partners LLC
+2025-11-19 23:57:34,178 - INFO - Searching for website...
+2025-11-19 23:57:35,814 - INFO -   ✗ No emails found
+2025-11-19 23:57:37,820 - INFO - 
+[39/464] (#39) Ashir Capital, Inc.
+2025-11-19 23:57:37,820 - INFO - Searching for website...
+2025-11-19 23:57:38,854 - INFO -   ✗ No emails found
+2025-11-19 23:57:40,860 - INFO - 
+[40/464] (#40) Asset Management Services LLC
+2025-11-19 23:57:40,860 - INFO - Searching for website...
+2025-11-19 23:57:41,389 - INFO -   ✗ No emails found
+2025-11-19 23:57:43,393 - INFO - 
+[41/464] (#41) Astor Group, LLC
+2025-11-19 23:57:43,393 - INFO - Searching for website...
+2025-11-19 23:57:43,707 - INFO -   Guessed: https://astor.net
+2025-11-19 23:57:43,735 - INFO -   ✗ No emails found
+2025-11-19 23:57:45,740 - INFO - 
+[42/464] (#42) Athelera LLC
+2025-11-19 23:57:45,741 - INFO - Searching for website...
+2025-11-19 23:57:46,004 - INFO -   ✗ No emails found
+2025-11-19 23:57:48,006 - INFO - 
+[43/464] (#43) Atlas Capital Services, LLC
+2025-11-19 23:57:48,006 - INFO - Searching for website...
+2025-11-19 23:57:50,019 - INFO -   Guessed: https://atlasservices.com
+2025-11-19 23:57:52,376 - INFO -   ✗ No emails found
+2025-11-19 23:57:54,376 - INFO - 
+[44/464] (#44) Aubridge Partners
+2025-11-19 23:57:54,376 - INFO - Searching for website...
+2025-11-19 23:57:54,612 - INFO -   ✗ No emails found
+2025-11-19 23:57:56,614 - INFO - 
+[45/464] (#45) Aurora Capital LLC
+2025-11-19 23:57:56,614 - INFO - Searching for website...
+2025-11-19 23:58:08,664 - INFO -   ✗ No emails found
+2025-11-19 23:58:10,670 - INFO - 
+[46/464] (#46) Avalon Group, Ltd.
+2025-11-19 23:58:10,671 - INFO - Searching for website...
+2025-11-19 23:58:10,953 - INFO -   ✗ No emails found
+2025-11-19 23:58:12,955 - INFO - 
+[47/464] (#47) Avec Capital, LLC
+2025-11-19 23:58:12,955 - INFO - Searching for website...
+2025-11-19 23:58:19,743 - INFO -   Guessed: https://avec.net
+2025-11-19 23:58:19,918 - INFO -   ✗ No emails found
+2025-11-19 23:58:21,924 - INFO - 
+[48/464] (#48) Azla Advisors
+2025-11-19 23:58:21,924 - INFO - Searching for website...
+2025-11-19 23:58:22,097 - INFO -   ✗ No emails found
+2025-11-19 23:58:24,102 - INFO - 
+[49/464] (#49) Barman Capital LLC
+2025-11-19 23:58:24,103 - INFO - Searching for website...
+2025-11-19 23:58:24,330 - INFO -   ✗ No emails found
+2025-11-19 23:58:26,332 - INFO - 
+[50/464] (#50) Barnett & Partners, LLC
+2025-11-19 23:58:26,333 - INFO - Searching for website...
+2025-11-19 23:58:26,539 - INFO -   ✗ No emails found
+2025-11-19 23:58:28,544 - INFO - 
+============================================================
+2025-11-19 23:58:28,544 - INFO - Progress: 50/464
+2025-11-19 23:58:28,544 - INFO - Websites: 24 (48.0%)
+2025-11-19 23:58:28,545 - INFO - Emails: 8 (16.0%)
+2025-11-19 23:58:28,545 - INFO - Rate: 14.0/min | ETA: 29.5 min
+2025-11-19 23:58:28,545 - INFO - ============================================================
+
+2025-11-19 23:58:28,545 - INFO - 
+[51/464] (#51) Baron Advisors LLC
+2025-11-19 23:58:28,545 - INFO - Searching for website...
+2025-11-19 23:58:38,773 - INFO -   ✗ No emails found
+2025-11-19 23:58:40,776 - INFO - 
+[52/464] (#52) Baytree Capital Associates, LLC
+2025-11-19 23:58:40,776 - INFO - Searching for website...
+2025-11-19 23:58:50,953 - INFO -   ✗ No emails found
+2025-11-19 23:58:52,957 - INFO - 
+[53/464] (#53) Belstone Capital LLC
+2025-11-19 23:58:52,958 - INFO - Searching for website...
+2025-11-19 23:58:53,372 - INFO -   Guessed: https://belstone.com
+2025-11-19 23:58:54,075 - INFO -   ✗ No emails found
+2025-11-19 23:58:56,079 - INFO - 
+[54/464] (#54) Bentley Associates L.P.
+2025-11-19 23:58:56,079 - INFO - Searching for website...
+2025-11-19 23:58:56,254 - INFO -   ✗ No emails found
+2025-11-19 23:58:58,259 - INFO - 
+[55/464] (#55) Berenson & Company
+2025-11-19 23:58:58,260 - INFO - Searching for website...
+2025-11-19 23:58:58,424 - INFO -   ✗ No emails found
+2025-11-19 23:59:00,430 - INFO - 
+[56/464] (#56) Berkshire Capital Corporation
+2025-11-19 23:59:00,430 - INFO - Searching for website...
+2025-11-19 23:59:00,701 - INFO -   ✗ No emails found
+2025-11-19 23:59:02,706 - INFO - 
+[57/464] (#57) Blackcomb Advisors LLC
+2025-11-19 23:59:02,707 - INFO - Searching for website...
+2025-11-19 23:59:02,970 - INFO -   ✗ No emails found
+2025-11-19 23:59:04,974 - INFO - 
+[58/464] (#58) Blitzer, Clancy & Company
+2025-11-19 23:59:04,975 - INFO - Searching for website...
+2025-11-19 23:59:05,260 - INFO -   ✗ No emails found
+2025-11-19 23:59:07,266 - INFO - 
+[59/464] (#59) Bollinger, Wells, Lett, & Co. Inc.
+2025-11-19 23:59:07,267 - INFO - Searching for website...
+2025-11-19 23:59:07,481 - INFO -   ✗ No emails found
+2025-11-19 23:59:09,486 - INFO - 
+[60/464] (#60) BOVARO Partners, LLC
+2025-11-19 23:59:09,487 - INFO - Searching for website...
+2025-11-19 23:59:10,232 - INFO -   ✗ No emails found
+2025-11-19 23:59:12,233 - INFO - 
+[61/464] (#61) Bozano, Simonsen Securities, Inc.
+2025-11-19 23:59:12,234 - INFO - Searching for website...
+2025-11-19 23:59:12,467 - INFO -   ✗ No emails found
+2025-11-19 23:59:14,473 - INFO - 
+[62/464] (#62) BPC Group LLC
+2025-11-19 23:59:14,473 - INFO - Searching for website...
+2025-11-19 23:59:14,963 - INFO -   Guessed: https://bpc.com
+2025-11-19 23:59:15,270 - INFO -   ✓ 1 emails: hello@bpc.com
+2025-11-19 23:59:17,276 - INFO - 
+[63/464] (#63) Brittany Capital Group Inc.
+2025-11-19 23:59:17,276 - INFO - Searching for website...
+2025-11-19 23:59:20,587 - INFO -   Guessed: https://brittany.com
+2025-11-19 23:59:26,789 - INFO -   ✗ No emails found
+2025-11-19 23:59:28,792 - INFO - 
+[64/464] (#64) Broadband Capital Management LLC
+2025-11-19 23:59:28,794 - INFO - Searching for website...
+2025-11-19 23:59:29,516 - INFO -   Guessed: https://broadbandmanagement.com
+2025-11-19 23:59:30,366 - INFO -   ✗ No emails found
+2025-11-19 23:59:32,368 - INFO - 
+[65/464] (#65) Broadmark Capital, LLC
+2025-11-19 23:59:32,368 - INFO - Searching for website...
+2025-11-19 23:59:42,934 - INFO -   ✗ No emails found
+2025-11-19 23:59:44,942 - INFO - 
+[66/464] (#66) Brocair Partners LLC
+2025-11-19 23:59:44,943 - INFO - Searching for website...
+2025-11-19 23:59:51,217 - INFO -   ✗ No emails found
+2025-11-19 23:59:53,222 - INFO - 
+[67/464] (#67) Brock Capital Group LLC
+2025-11-19 23:59:53,223 - INFO - Searching for website...
+2025-11-19 23:59:53,526 - INFO -   ✗ No emails found
+2025-11-19 23:59:55,527 - INFO - 
+[68/464] (#68) Brooks, Houghton & Company, Inc.
+2025-11-19 23:59:55,527 - INFO - Searching for website...
+2025-11-19 23:59:55,686 - INFO -   ✗ No emails found
+2025-11-19 23:59:57,687 - INFO - 
+[69/464] (#69) Bryan Glass Securities, Inc.
+2025-11-19 23:59:57,687 - INFO - Searching for website...
+2025-11-19 23:59:57,894 - INFO -   ✗ No emails found
+2025-11-19 23:59:59,895 - INFO - 
+[70/464] (#70) Business Development Asia LLC
+2025-11-19 23:59:59,896 - INFO - Searching for website...
+2025-11-20 00:00:00,079 - INFO -   ✗ No emails found
+2025-11-20 00:00:02,084 - INFO - 
+[71/464] (#71) Butler, Chapman & Co. LLC
+2025-11-20 00:00:02,085 - INFO - Searching for website...
+2025-11-20 00:00:02,260 - INFO -   ✗ No emails found
+2025-11-20 00:00:04,265 - INFO - 
+[72/464] (#72) Cain Brothers & Company, LLC
+2025-11-20 00:00:04,265 - INFO - Searching for website...
+2025-11-20 00:00:04,476 - INFO -   ✗ No emails found
+2025-11-20 00:00:06,482 - INFO - 
+[73/464] (#73) Calgary Enterprises, Inc.
+2025-11-20 00:00:06,482 - INFO - Searching for website...
+2025-11-20 00:00:07,186 - INFO -   Guessed: https://calgaryenterprises.com
+2025-11-20 00:00:07,914 - INFO -   ✓ 3 emails: heard@calgaryenterprises.com, insalaco@calgaryenterprises.com, lester@calgaryenterprises.com
+2025-11-20 00:00:09,919 - INFO - 
+[74/464] (#74) Caliburn Venture Advisors LLC
+2025-11-20 00:00:09,920 - INFO - Searching for website...
+2025-11-20 00:00:10,073 - INFO -   ✗ No emails found
+2025-11-20 00:00:12,077 - INFO - 
+[75/464] (#75) CAMBIUM USA, Inc.
+2025-11-20 00:00:12,077 - INFO - Searching for website...
+2025-11-20 00:00:12,333 - INFO -   ✗ No emails found
+2025-11-20 00:00:14,339 - INFO - 
+============================================================
+2025-11-20 00:00:14,339 - INFO - Progress: 75/464
+2025-11-20 00:00:14,340 - INFO - Websites: 29 (38.7%)
+2025-11-20 00:00:14,340 - INFO - Emails: 10 (13.3%)
+2025-11-20 00:00:14,340 - INFO - Rate: 14.1/min | ETA: 27.6 min
+2025-11-20 00:00:14,340 - INFO - ============================================================
+
+2025-11-20 00:00:14,340 - INFO - 
+[76/464] (#76) Cambridge International Partners, Inc.
+2025-11-20 00:00:14,340 - INFO - Searching for website...
+2025-11-20 00:00:16,334 - INFO -   ✗ No emails found
+2025-11-20 00:00:18,339 - INFO - 
+[77/464] (#77) Cantor Fitzgerald, LP
+2025-11-20 00:00:18,342 - INFO - Searching for website...
+2025-11-20 00:00:18,524 - INFO -   ✗ No emails found
+2025-11-20 00:00:20,529 - INFO - 
+[78/464] (#78) Carriage Hill
+2025-11-20 00:00:20,530 - INFO - Searching for website...
+2025-11-20 00:00:20,850 - INFO -   Guessed: https://carriagehill.com
+2025-11-20 00:00:21,072 - INFO -   ✓ 1 emails: info@carriagehill.com
+2025-11-20 00:00:23,077 - INFO - 
+[79/464] (#79) Carver Cross Incorporated
+2025-11-20 00:00:23,077 - INFO - Searching for website...
+2025-11-20 00:00:23,237 - INFO -   ✗ No emails found
+2025-11-20 00:00:25,239 - INFO - 
+[80/464] (#80) Casesa Shapiro Group LLC
+2025-11-20 00:00:25,240 - INFO - Searching for website...
+2025-11-20 00:00:25,525 - INFO -   ✗ No emails found
+2025-11-20 00:00:27,528 - INFO - 
+[81/464] (#81) Casimir Capital L.P.
+2025-11-20 00:00:27,529 - INFO - Searching for website...
+2025-11-20 00:00:27,729 - INFO -   ✗ No emails found
+2025-11-20 00:00:29,734 - INFO - 
+[82/464] (#82) CastleOak Securities, L.P.
+2025-11-20 00:00:29,735 - INFO - Searching for website...
+2025-11-20 00:00:29,947 - INFO -   ✗ No emails found
+2025-11-20 00:00:31,949 - INFO - 
+[83/464] (#83) Centerboard Group
+2025-11-20 00:00:31,950 - INFO - Searching for website...
+2025-11-20 00:00:32,788 - INFO -   ✗ No emails found
+2025-11-20 00:00:34,793 - INFO - 
+[84/464] (#84) Centerview Partners LLC
+2025-11-20 00:00:34,793 - INFO - Searching for website...
+2025-11-20 00:00:36,006 - INFO -   Guessed: https://centerview.com
+2025-11-20 00:00:38,954 - INFO -   ✗ No emails found
+2025-11-20 00:00:40,959 - INFO - 
+[85/464] (#85) CFC Capital LLC
+2025-11-20 00:00:40,959 - INFO - Searching for website...
+2025-11-20 00:00:42,003 - INFO -   Guessed: https://cfc.com
+2025-11-20 00:00:42,871 - INFO -   ✓ 1 emails: ugraves@cfc.com
+2025-11-20 00:00:44,875 - INFO - 
+[86/464] (#86) Chardan Capital Markets, LLC
+2025-11-20 00:00:44,876 - INFO - Searching for website...
+2025-11-20 00:00:45,026 - INFO -   ✗ No emails found
+2025-11-20 00:00:47,031 - INFO - 
+[87/464] (#87) Charles Morgan Securities, Inc.
+2025-11-20 00:00:47,032 - INFO - Searching for website...
+2025-11-20 00:00:47,200 - INFO -   ✗ No emails found
+2025-11-20 00:00:49,205 - INFO - 
+[88/464] (#88) Charleston Capital Corp.
+2025-11-20 00:00:49,207 - INFO - Searching for website...
+2025-11-20 00:00:50,067 - INFO -   Guessed: https://charleston.com
+2025-11-20 00:00:50,958 - INFO -   ✓ 1 emails: advertise@charleston.com
+2025-11-20 00:00:52,963 - INFO - 
+[89/464] (#89) Chartered Capital Advisers, Inc.
+2025-11-20 00:00:52,963 - INFO - Searching for website...
+2025-11-20 00:00:53,130 - INFO -   ✗ No emails found
+2025-11-20 00:00:55,132 - INFO - 
+[90/464] (#90) Chartered Capital LLC
+2025-11-20 00:00:55,133 - INFO - Searching for website...
+2025-11-20 00:00:55,606 - INFO -   Guessed: https://chartered.com
+2025-11-20 00:00:55,914 - INFO -   ✓ 1 emails: royedwardmesser@gmail.com
+2025-11-20 00:00:57,919 - INFO - 
+[91/464] (#91) CHELA Technology Partners, LLC
+2025-11-20 00:00:57,920 - INFO - Searching for website...
+2025-11-20 00:00:58,067 - INFO -   ✗ No emails found
+2025-11-20 00:01:00,071 - INFO - 
+[92/464] (#92) Chestnut Hill Partners
+2025-11-20 00:01:00,071 - INFO - Searching for website...
+2025-11-20 00:01:00,514 - INFO -   Guessed: https://chestnuthill.com
+2025-11-20 00:01:00,636 - INFO -   ✓ 1 emails: support@epik.com
+2025-11-20 00:01:02,642 - INFO - 
+[93/464] (#93) Chiron Partners LLC
+2025-11-20 00:01:02,642 - INFO - Searching for website...
+2025-11-20 00:01:07,998 - INFO -   ✗ No emails found
+2025-11-20 00:01:10,001 - INFO - 
+[94/464] (#94) Christman, Peters & Madden
+2025-11-20 00:01:10,001 - INFO - Searching for website...
+2025-11-20 00:01:10,159 - INFO -   ✗ No emails found
+2025-11-20 00:01:12,160 - INFO - 
+[95/464] (#95) Cicerone Capital LLC
+2025-11-20 00:01:12,161 - INFO - Searching for website...
+2025-11-20 00:01:17,719 - INFO -   ✗ No emails found
+2025-11-20 00:01:19,725 - INFO - 
+[96/464] (#96) Clairfield International
+2025-11-20 00:01:19,725 - INFO - Searching for website...
+2025-11-20 00:01:21,793 - INFO -   Guessed: https://clairfieldinternational.com
+2025-11-20 00:01:24,256 - INFO -   ✗ No emails found
+2025-11-20 00:01:26,263 - INFO - 
+[97/464] (#97) CMET Finance Holdings, Inc.
+2025-11-20 00:01:26,263 - INFO - Searching for website...
+2025-11-20 00:01:26,468 - INFO -   ✗ No emails found
+2025-11-20 00:01:28,473 - INFO - 
+[98/464] (#98) Coady Diemar Partners, LLC
+2025-11-20 00:01:28,473 - INFO - Searching for website...
+2025-11-20 00:01:28,771 - INFO -   Guessed: https://coadydiemar.com
+2025-11-20 00:01:28,955 - INFO -   ✓ 3 emails: 2062d0a4929b45348643784b5cb39c36@sentry.wixpress.com, 605a7baede844d278b89dc95ae0a9123@sentry-next.wixpress.com, 8eb368c655b84e029ed79ad7a5c1718e@sentry.wixpress.com
+2025-11-20 00:01:30,965 - INFO - 
+[99/464] (#99) Cohen & Steers Capital Advisors, LLC
+2025-11-20 00:01:30,966 - INFO - Searching for website...
+2025-11-20 00:01:31,185 - INFO -   ✗ No emails found
+2025-11-20 00:01:33,195 - INFO - 
+[100/464] (#100) Colebrooke Capital, Inc.
+2025-11-20 00:01:33,196 - INFO - Searching for website...
+2025-11-20 00:01:33,570 - INFO -   ✗ No emails found
+2025-11-20 00:01:35,578 - INFO - 
+============================================================
+2025-11-20 00:01:35,578 - INFO - Progress: 100/464
+2025-11-20 00:01:35,578 - INFO - Websites: 37 (37.0%)
+2025-11-20 00:01:35,579 - INFO - Emails: 16 (16.0%)
+2025-11-20 00:01:35,579 - INFO - Rate: 15.0/min | ETA: 24.3 min
+2025-11-20 00:01:35,579 - INFO - ============================================================
+
+2025-11-20 00:01:35,579 - INFO - 
+[101/464] (#101) Coleman & Company Securities, Inc.
+2025-11-20 00:01:35,579 - INFO - Searching for website...
+2025-11-20 00:01:35,838 - INFO -   ✗ No emails found
+2025-11-20 00:01:37,845 - INFO - 
+[102/464] (#102) Collins Sivy
+2025-11-20 00:01:37,845 - INFO - Searching for website...
+2025-11-20 00:01:38,078 - INFO -   ✗ No emails found
+2025-11-20 00:01:40,084 - INFO - 
+[103/464] (#103) Columbia Strategy LLC
+2025-11-20 00:01:40,084 - INFO - Searching for website...
+2025-11-20 00:01:40,222 - INFO -   ✗ No emails found
+2025-11-20 00:01:42,224 - INFO - 
+[104/464] (#104) Commodore Funding Corp.
+2025-11-20 00:01:42,224 - INFO - Searching for website...
+2025-11-20 00:01:42,512 - INFO -   Guessed: https://commodorefunding.com
+2025-11-20 00:01:42,722 - INFO -   ✗ No emails found
+2025-11-20 00:01:44,730 - INFO - 
+[105/464] (#105) Compass Advisers Group, LLC
+2025-11-20 00:01:44,730 - INFO - Searching for website...
+2025-11-20 00:01:49,895 - INFO -   ✗ No emails found
+2025-11-20 00:01:51,903 - INFO - 
+[106/464] (#106) Compass Capital Group
+2025-11-20 00:01:51,904 - INFO - Searching for website...
+2025-11-20 00:01:52,440 - INFO -   Guessed: https://compass.com
+2025-11-20 00:01:53,277 - INFO -   ✓ 1 emails: press@compass.com
+2025-11-20 00:01:55,287 - INFO - 
+[107/464] (#107) Context Capital Group
+2025-11-20 00:01:55,288 - INFO - Searching for website...
+2025-11-20 00:01:55,877 - INFO -   ✗ No emails found
+2025-11-20 00:01:57,884 - INFO - 
+[108/464] (#108) Continental Advisory Services LLC
+2025-11-20 00:01:57,885 - INFO - Searching for website...
+2025-11-20 00:01:58,150 - INFO -   ✗ No emails found
+2025-11-20 00:02:00,159 - INFO - 
+[109/464] (#109) Conway Del Genio Gries & Co., LLC
+2025-11-20 00:02:00,160 - INFO - Searching for website...
+2025-11-20 00:02:00,366 - INFO -   ✗ No emails found
+2025-11-20 00:02:02,376 - INFO - 
+[110/464] (#110) Cora Capital Advisors, LLC
+2025-11-20 00:02:02,377 - INFO - Searching for website...
+2025-11-20 00:02:05,054 - INFO -   Guessed: https://coraadvisors.com
+2025-11-20 00:02:05,386 - INFO -   ✗ No emails found
+2025-11-20 00:02:07,392 - INFO - 
+[111/464] (#111) Corinthian Partners, L.L.C.
+2025-11-20 00:02:07,392 - INFO - Searching for website...
+2025-11-20 00:02:07,664 - INFO -   ✗ No emails found
+2025-11-20 00:02:09,671 - INFO - 
+[112/464] (#112) Corporate Universe, Inc. (OTCPK:COUV)
+2025-11-20 00:02:09,671 - INFO - Searching for website...
+2025-11-20 00:02:09,894 - INFO -   ✗ No emails found
+2025-11-20 00:02:11,903 - INFO - 
+[113/464] (#113) Cowen & Co., LLC
+2025-11-20 00:02:11,904 - INFO - Searching for website...
+2025-11-20 00:02:12,098 - INFO -   ✗ No emails found
+2025-11-20 00:02:14,103 - INFO - 
+[114/464] (#114) CRG Partners Group, LLC
+2025-11-20 00:02:14,103 - INFO - Searching for website...
+2025-11-20 00:02:18,158 - INFO -   ✗ No emails found
+2025-11-20 00:02:20,166 - INFO - 
+[115/464] (#115) Cromwell, Morgan
+2025-11-20 00:02:20,167 - INFO - Searching for website...
+2025-11-20 00:02:20,376 - INFO -   ✗ No emails found
+2025-11-20 00:02:22,378 - INFO - 
+[116/464] (#116) Cross Border Enterprises LLC
+2025-11-20 00:02:22,379 - INFO - Searching for website...
+2025-11-20 00:02:22,609 - INFO -   Guessed: https://crossborderenterprises.com
+2025-11-20 00:02:22,672 - INFO -   ✗ No emails found
+2025-11-20 00:02:24,677 - INFO - 
+[117/464] (#117) Crucible Capital Group, Inc.
+2025-11-20 00:02:24,678 - INFO - Searching for website...
+2025-11-20 00:02:31,192 - INFO -   Guessed: https://crucible.net
+2025-11-20 00:02:31,389 - INFO -   ✗ No emails found
+2025-11-20 00:02:33,392 - INFO - 
+[118/464] (#118) Crusader Financial Group, Inc.
+2025-11-20 00:02:33,393 - INFO - Searching for website...
+2025-11-20 00:02:33,718 - INFO -   Guessed: https://crusaderfinancial.com
+2025-11-20 00:02:33,941 - INFO -   ✓ 4 emails: 605a7baede844d278b89dc95ae0a9123@sentry-next.wixpress.com, 8c4075d5481d476e945486754f783364@sentry.io, c183baa23371454f99f417f6616b724d@sentry.wixpress.com, dd0a55ccb8124b9c9d938e3acf41f8aa@sentry.wixpress.com
+2025-11-20 00:02:35,946 - INFO - 
+[119/464] (#119) CSG Partners, LLC
+2025-11-20 00:02:35,947 - INFO - Searching for website...
+2025-11-20 00:02:36,476 - INFO -   Guessed: https://csg.net
+2025-11-20 00:02:36,676 - INFO -   ✓ 3 emails: 2062d0a4929b45348643784b5cb39c36@sentry.wixpress.com, 605a7baede844d278b89dc95ae0a9123@sentry-next.wixpress.com, info@csg.net
+2025-11-20 00:02:38,681 - INFO - 
+[120/464] (#120) Cue Capital
+2025-11-20 00:02:38,682 - INFO - Searching for website...
+2025-11-20 00:02:40,209 - INFO -   Guessed: https://cue.com
+2025-11-20 00:02:41,961 - INFO -   ✗ No emails found
+2025-11-20 00:02:43,966 - INFO - 
+[121/464] (#121) Cypress Associates LLC
+2025-11-20 00:02:43,966 - INFO - Searching for website...
+2025-11-20 00:02:44,288 - INFO -   Guessed: https://cypressassociates.com
+2025-11-20 00:02:44,507 - INFO -   ✗ No emails found
+2025-11-20 00:02:46,509 - INFO - 
+[122/464] (#122) D.H. Blair Investment Banking Corp.
+2025-11-20 00:02:46,510 - INFO - Searching for website...
+2025-11-20 00:02:46,732 - INFO -   ✗ No emails found
+2025-11-20 00:02:48,736 - INFO - 
+[123/464] (#123) Dahlman Rose & Company, LLC
+2025-11-20 00:02:48,736 - INFO - Searching for website...
+2025-11-20 00:02:48,950 - INFO -   ✗ No emails found
+2025-11-20 00:02:50,953 - INFO - 
+[124/464] (#124) Danford Capital Group
+2025-11-20 00:02:50,954 - INFO - Searching for website...
+2025-11-20 00:02:51,867 - INFO -   Guessed: https://danford.net
+2025-11-20 00:02:52,350 - INFO -   ✗ No emails found
+2025-11-20 00:02:54,352 - INFO - 
+[125/464] (#125) Daroth Capital LLC
+2025-11-20 00:02:54,353 - INFO - Searching for website...
+2025-11-20 00:02:54,625 - INFO -   Guessed: https://daroth.com
+2025-11-20 00:02:54,807 - INFO -   ✓ 1 emails: 605a7baede844d278b89dc95ae0a9123@sentry-next.wixpress.com
+2025-11-20 00:02:56,813 - INFO - 
+============================================================
+2025-11-20 00:02:56,813 - INFO - Progress: 125/464
+2025-11-20 00:02:56,813 - INFO - Websites: 48 (38.4%)
+2025-11-20 00:02:56,813 - INFO - Emails: 20 (16.0%)
+2025-11-20 00:02:56,813 - INFO - Rate: 15.6/min | ETA: 21.8 min
+2025-11-20 00:02:56,814 - INFO - ============================================================
+
+2025-11-20 00:02:56,814 - INFO - 
+[126/464] (#126) Das Consulting LLC
+2025-11-20 00:02:56,814 - INFO - Searching for website...
+2025-11-20 00:02:56,995 - INFO -   ✗ No emails found
+2025-11-20 00:02:58,997 - INFO - 
+[127/464] (#127) David Blech & Company Incorporated
+2025-11-20 00:02:58,997 - INFO - Searching for website...
+2025-11-20 00:02:59,161 - INFO -   ✗ No emails found
+2025-11-20 00:03:01,166 - INFO - 
+[128/464] (#128) David N. Deutsch & Co., Inc.
+2025-11-20 00:03:01,167 - INFO - Searching for website...
+2025-11-20 00:03:01,312 - INFO -   ✗ No emails found
+2025-11-20 00:03:03,313 - INFO - 
+[129/464] (#129) DDA & Company, LLC
+2025-11-20 00:03:03,314 - INFO - Searching for website...
+2025-11-20 00:03:05,581 - INFO -   Guessed: https://ddacompany.com
+2025-11-20 00:03:07,806 - INFO -   ✗ No emails found
+2025-11-20 00:03:09,809 - INFO - 
+[130/464] (#130) DDW Partners
+2025-11-20 00:03:09,810 - INFO - Searching for website...
+2025-11-20 00:03:16,913 - INFO -   Guessed: https://ddw.net
+2025-11-20 00:03:22,075 - INFO -   ✓ 1 emails: info@ddw.net
+2025-11-20 00:03:24,080 - INFO - 
+[131/464] (#131) Delaware Bay Company, The
+2025-11-20 00:03:24,081 - INFO - Searching for website...
+2025-11-20 00:03:24,254 - INFO -   ✗ No emails found
+2025-11-20 00:03:26,259 - INFO - 
+[132/464] (#132) DeSilva & Phillips, LLC
+2025-11-20 00:03:26,260 - INFO - Searching for website...
+2025-11-20 00:03:26,545 - INFO -   ✗ No emails found
+2025-11-20 00:03:28,550 - INFO - 
+[133/464] (#133) Deucalion Advisors, LLC
+2025-11-20 00:03:28,551 - INFO - Searching for website...
+2025-11-20 00:03:32,280 - INFO -   ✗ No emails found
+2025-11-20 00:03:34,285 - INFO - 
+[134/464] (#134) Devon Value Advisers
+2025-11-20 00:03:34,286 - INFO - Searching for website...
+2025-11-20 00:03:34,440 - INFO -   ✗ No emails found
+2025-11-20 00:03:36,443 - INFO - 
+[135/464] (#135) DG Investment Bank
+2025-11-20 00:03:36,443 - INFO - Searching for website...
+2025-11-20 00:03:36,612 - INFO -   ✗ No emails found
+2025-11-20 00:03:38,613 - INFO - 
+[136/464] (#136) Diamond Edge Capital Partners, LLC
+2025-11-20 00:03:38,614 - INFO - Searching for website...
+2025-11-20 00:03:38,961 - INFO -   Guessed: https://diamondedge.com
+2025-11-20 00:03:39,202 - INFO -   ✗ No emails found
+2025-11-20 00:03:41,205 - INFO - 
+[137/464] (#137) Diaz & Altschul Group LLC
+2025-11-20 00:03:41,206 - INFO - Searching for website...
+2025-11-20 00:03:41,357 - INFO -   ✗ No emails found
+2025-11-20 00:03:43,363 - INFO - 
+[138/464] (#138) Dinosaur Securities, LLC
+2025-11-20 00:03:43,364 - INFO - Searching for website...
+2025-11-20 00:03:43,566 - INFO -   ✗ No emails found
+2025-11-20 00:03:45,572 - INFO - 
+[139/464] (#139) Divine Capital Markets LLC
+2025-11-20 00:03:45,572 - INFO - Searching for website...
+2025-11-20 00:03:45,785 - INFO -   ✗ No emails found
+2025-11-20 00:03:47,790 - INFO - 
+[140/464] (#140) Dome Securities Corp.
+2025-11-20 00:03:47,791 - INFO - Searching for website...
+2025-11-20 00:03:48,029 - INFO -   ✗ No emails found
+2025-11-20 00:03:50,035 - INFO - 
+[141/464] (#141) Dominick & Dominick LLC
+2025-11-20 00:03:50,035 - INFO - Searching for website...
+2025-11-20 00:03:50,189 - INFO -   ✗ No emails found
+2025-11-20 00:03:52,195 - INFO - 
+[142/464] (#142) Dooley Associates, LLC
+2025-11-20 00:03:52,195 - INFO - Searching for website...
+2025-11-20 00:04:02,539 - INFO -   ✗ No emails found
+2025-11-20 00:04:04,544 - INFO - 
+[143/464] (#143) Drake & Co. Inc.
+2025-11-20 00:04:04,544 - INFO - Searching for website...
+2025-11-20 00:04:04,765 - INFO -   ✗ No emails found
+2025-11-20 00:04:06,770 - INFO - 
+[144/464] (#144) Duff & Phelps Corporation (NYSE:DUF)
+2025-11-20 00:04:06,770 - INFO - Searching for website...
+2025-11-20 00:04:06,963 - INFO -   ✗ No emails found
+2025-11-20 00:04:08,968 - INFO - 
+[145/464] (#145) Durham Capital Corporation
+2025-11-20 00:04:08,969 - INFO - Searching for website...
+2025-11-20 00:04:09,138 - INFO -   ✗ No emails found
+2025-11-20 00:04:11,139 - INFO - 
+[146/464] (#146) Dynamica, Inc.
+2025-11-20 00:04:11,139 - INFO - Searching for website...
+2025-11-20 00:04:11,489 - INFO -   Guessed: https://dynamica.com
+2025-11-20 00:04:11,640 - INFO -   ✗ No emails found
+2025-11-20 00:04:13,645 - INFO - 
+[147/464] (#147) DZ Financial Markets LLC
+2025-11-20 00:04:13,645 - INFO - Searching for website...
+2025-11-20 00:04:13,820 - INFO -   ✗ No emails found
+2025-11-20 00:04:15,825 - INFO - 
+[148/464] (#148) e-bitda, LLC
+2025-11-20 00:04:15,826 - INFO - Searching for website...
+2025-11-20 00:04:16,713 - INFO -   ✗ No emails found
+2025-11-20 00:04:18,719 - INFO - 
+[149/464] (#149) EA Capital, LLC
+2025-11-20 00:04:18,719 - INFO - Searching for website...
+2025-11-20 00:04:19,004 - INFO -   Guessed: https://ea.com
+2025-11-20 00:04:19,512 - INFO -   ✗ No emails found
+2025-11-20 00:04:21,518 - INFO - 
+[150/464] (#150) East Wind Advisors, LLC
+2025-11-20 00:04:21,518 - INFO - Searching for website...
+2025-11-20 00:04:21,771 - INFO -   Guessed: https://eastwindadvisors.com
+2025-11-20 00:04:21,951 - INFO -   ✓ 1 emails: info@eastwindadvisors.com
+2025-11-20 00:04:23,953 - INFO - 
+============================================================
+2025-11-20 00:04:23,953 - INFO - Progress: 150/464
+2025-11-20 00:04:23,953 - INFO - Websites: 54 (36.0%)
+2025-11-20 00:04:23,953 - INFO - Emails: 22 (14.7%)
+2025-11-20 00:04:23,954 - INFO - Rate: 15.8/min | ETA: 19.9 min
+2025-11-20 00:04:23,954 - INFO - ============================================================
+
+2025-11-20 00:04:23,954 - INFO - 
+[151/464] (#151) Edgemont Capital Partners, L.P.
+2025-11-20 00:04:23,954 - INFO - Searching for website...
+2025-11-20 00:04:24,119 - INFO -   ✗ No emails found
+2025-11-20 00:04:26,124 - INFO - 
+[152/464] (#152) Edward Andrews Group, Inc., The
+2025-11-20 00:04:26,125 - INFO - Searching for website...
+2025-11-20 00:04:26,347 - INFO -   ✗ No emails found
+2025-11-20 00:04:28,349 - INFO - 
+[153/464] (#153) EGS Securities Corp.
+2025-11-20 00:04:28,350 - INFO - Searching for website...
+2025-11-20 00:04:28,492 - INFO -   ✗ No emails found
+2025-11-20 00:04:30,494 - INFO - 
+[154/464] (#154) Elben, LLC
+2025-11-20 00:04:30,494 - INFO - Searching for website...
+2025-11-20 00:04:30,873 - INFO -   ✗ No emails found
+2025-11-20 00:04:32,875 - INFO - 
+[155/464] (#155) Elixir Advisors
+2025-11-20 00:04:32,875 - INFO - Searching for website...
+2025-11-20 00:04:37,999 - INFO -   ✗ No emails found
+2025-11-20 00:04:40,004 - INFO - 
+[156/464] (#156) Enclave Capital LLC
+2025-11-20 00:04:40,005 - INFO - Searching for website...
+2025-11-20 00:04:40,739 - INFO -   Guessed: https://enclave.com
+2025-11-20 00:04:41,537 - INFO -   ✗ No emails found
+2025-11-20 00:04:43,539 - INFO - 
+[157/464] (#157) ETICO Capital LLC
+2025-11-20 00:04:43,540 - INFO - Searching for website...
+2025-11-20 00:04:43,990 - INFO -   Guessed: https://etico.net
+2025-11-20 00:04:44,453 - INFO -   ✗ No emails found
+2025-11-20 00:04:46,459 - INFO - 
+[158/464] (#158) Etkin & Company, Incorporated
+2025-11-20 00:04:46,459 - INFO - Searching for website...
+2025-11-20 00:04:46,644 - INFO -   ✗ No emails found
+2025-11-20 00:04:48,649 - INFO - 
+[159/464] (#159) Etradex, Corp.
+2025-11-20 00:04:48,649 - INFO - Searching for website...
+2025-11-20 00:04:48,847 - INFO -   ✗ No emails found
+2025-11-20 00:04:50,853 - INFO - 
+[160/464] (#160) Eureka Capital Markets, LLC
+2025-11-20 00:04:50,853 - INFO - Searching for website...
+2025-11-20 00:04:50,990 - INFO -   ✗ No emails found
+2025-11-20 00:04:52,996 - INFO - 
+[161/464] (#161) EuroConsult, Inc.
+2025-11-20 00:04:52,996 - INFO - Searching for website...
+2025-11-20 00:04:53,627 - INFO -   ✗ No emails found
+2025-11-20 00:04:55,633 - INFO - 
+[162/464] (#162) European American Advisors, Inc.
+2025-11-20 00:04:55,633 - INFO - Searching for website...
+2025-11-20 00:04:55,802 - INFO -   ✗ No emails found
+2025-11-20 00:04:57,804 - INFO - 
+[163/464] (#163) Evercore Partners Inc. (NYSE:EVR)
+2025-11-20 00:04:57,804 - INFO - Searching for website...
+2025-11-20 00:04:57,952 - INFO -   ✗ No emails found
+2025-11-20 00:04:59,957 - INFO - 
+[164/464] (#164) Excel Partners Holdings, LLC
+2025-11-20 00:04:59,957 - INFO - Searching for website...
+2025-11-20 00:05:00,113 - INFO -   ✗ No emails found
+2025-11-20 00:05:02,114 - INFO - 
+[165/464] (#165) Fieldstone Private Capital Group, Inc.
+2025-11-20 00:05:02,115 - INFO - Searching for website...
+2025-11-20 00:05:02,266 - INFO -   ✗ No emails found
+2025-11-20 00:05:04,272 - INFO - 
+[166/464] (#166) FinanceNYC, LLC
+2025-11-20 00:05:04,273 - INFO - Searching for website...
+2025-11-20 00:05:04,522 - INFO -   ✗ No emails found
+2025-11-20 00:05:06,528 - INFO - 
+[167/464] (#167) Financo, Inc.
+2025-11-20 00:05:06,528 - INFO - Searching for website...
+2025-11-20 00:05:11,957 - INFO -   ✗ No emails found
+2025-11-20 00:05:13,961 - INFO - 
+[168/464] (#168) First Cambridge Securities Corporation
+2025-11-20 00:05:13,962 - INFO - Searching for website...
+2025-11-20 00:05:14,124 - INFO -   ✗ No emails found
+2025-11-20 00:05:16,129 - INFO - 
+[169/464] (#169) First Equity Capital Securities, Inc.
+2025-11-20 00:05:16,129 - INFO - Searching for website...
+2025-11-20 00:05:21,259 - INFO -   ✗ No emails found
+2025-11-20 00:05:23,263 - INFO - 
+[170/464] (#170) First Metropolitan Securities Inc.
+2025-11-20 00:05:23,264 - INFO - Searching for website...
+2025-11-20 00:05:23,533 - INFO -   ✗ No emails found
+2025-11-20 00:05:25,536 - INFO - 
+[171/464] (#171) First Wall Street Capital
+2025-11-20 00:05:25,537 - INFO - Searching for website...
+2025-11-20 00:05:27,340 - INFO -   Guessed: https://firstwallstreet.net
+2025-11-20 00:05:29,730 - INFO -   ✓ 2 emails: kdunham@firstwallstreetreno.com, ldimarco@firstwallstreetreno.com
+2025-11-20 00:05:31,733 - INFO - 
+[172/464] (#172) Five Prime Advisors, LLC
+2025-11-20 00:05:31,733 - INFO - Searching for website...
+2025-11-20 00:05:31,972 - INFO -   Guessed: https://fiveprimeadvisors.com
+2025-11-20 00:05:32,082 - INFO -   ✓ 2 emails: carchibald@fiveprimeadvisors.com, rking@fiveprimeadvisors.com
+2025-11-20 00:05:34,084 - INFO - 
+[173/464] (#173) Foros Group LLC
+2025-11-20 00:05:34,085 - INFO - Searching for website...
+2025-11-20 00:05:34,510 - INFO -   Guessed: https://foros.com
+2025-11-20 00:05:35,074 - INFO -   ✓ 5 emails: elzbeta@foros.lt, info@foros.com, juris@foros.lv, vaclovas@foros.lt, vitalijus@foros.lt
+2025-11-20 00:05:37,078 - INFO - 
+[174/464] (#174) Foundation Ventures, LLC
+2025-11-20 00:05:37,079 - INFO - Searching for website...
+2025-11-20 00:05:37,461 - INFO -   Guessed: https://foundationventures.com
+2025-11-20 00:05:37,577 - INFO -   ✓ 1 emails: info@foundationventures.com
+2025-11-20 00:05:39,582 - INFO - 
+[175/464] (#175) Franklin Hamilton LLC
+2025-11-20 00:05:39,584 - INFO - Searching for website...
+2025-11-20 00:05:40,010 - INFO -   Guessed: https://franklinhamilton.com
+2025-11-20 00:05:41,319 - INFO -   ✗ No emails found
+2025-11-20 00:05:43,324 - INFO - 
+============================================================
+2025-11-20 00:05:43,325 - INFO - Progress: 175/464
+2025-11-20 00:05:43,325 - INFO - Websites: 61 (34.9%)
+2025-11-20 00:05:43,325 - INFO - Emails: 26 (14.9%)
+2025-11-20 00:05:43,325 - INFO - Rate: 16.2/min | ETA: 17.9 min
+2025-11-20 00:05:43,325 - INFO - ============================================================
+
+2025-11-20 00:05:43,326 - INFO - 
+[176/464] (#176) Fredericks Michael & Co.
+2025-11-20 00:05:43,326 - INFO - Searching for website...
+2025-11-20 00:05:43,541 - INFO -   ✗ No emails found
+2025-11-20 00:05:45,545 - INFO - 
+[177/464] (#177) Further Lane Securities L.P.
+2025-11-20 00:05:45,546 - INFO - Searching for website...
+2025-11-20 00:05:45,754 - INFO -   ✗ No emails found
+2025-11-20 00:05:47,759 - INFO - 
+[178/464] (#178) G.C. Andersen Partners, LLC
+2025-11-20 00:05:47,761 - INFO - Searching for website...
+2025-11-20 00:05:48,127 - INFO -   ✗ No emails found
+2025-11-20 00:05:50,129 - INFO - 
+[179/464] (#179) Galatioto Sports Partners LLC
+2025-11-20 00:05:50,130 - INFO - Searching for website...
+2025-11-20 00:05:50,385 - INFO -   ✗ No emails found
+2025-11-20 00:05:52,391 - INFO - 
+[180/464] (#180) Galileo Global Advisors LLC
+2025-11-20 00:05:52,391 - INFO - Searching for website...
+2025-11-20 00:05:52,665 - INFO -   ✗ No emails found
+2025-11-20 00:05:54,666 - INFO - 
+[181/464] (#181) Gary Stevens & Co.
+2025-11-20 00:05:54,666 - INFO - Searching for website...
+2025-11-20 00:05:54,933 - INFO -   ✗ No emails found
+2025-11-20 00:05:56,939 - INFO - 
+[182/464] (#182) Gelband & Company
+2025-11-20 00:05:56,939 - INFO - Searching for website...
+2025-11-20 00:05:57,139 - INFO -   ✗ No emails found
+2025-11-20 00:05:59,142 - INFO - 
+[183/464] (#183) Geller Biopharm, Inc.
+2025-11-20 00:05:59,142 - INFO - Searching for website...
+2025-11-20 00:06:04,295 - INFO -   ✗ No emails found
+2025-11-20 00:06:06,299 - INFO - 
+[184/464] (#184) GH Venture Partners, LLC
+2025-11-20 00:06:06,299 - INFO - Searching for website...
+2025-11-20 00:06:11,466 - INFO -   ✗ No emails found
+2025-11-20 00:06:13,472 - INFO - 
+[185/464] (#185) Gilford Securities Incorporated
+2025-11-20 00:06:13,473 - INFO - Searching for website...
+2025-11-20 00:06:13,649 - INFO -   ✗ No emails found
+2025-11-20 00:06:15,655 - INFO - 
+[186/464] (#186) GLC Advisors & Co., LLC
+2025-11-20 00:06:15,655 - INFO - Searching for website...
+2025-11-20 00:06:21,298 - INFO -   ✗ No emails found
+2025-11-20 00:06:23,303 - INFO - 
+[187/464] (#187) Gleacher & Company, Inc (NasdaqGS:GLCH)
+2025-11-20 00:06:23,304 - INFO - Searching for website...
+2025-11-20 00:06:23,418 - INFO -   ✗ No emails found
+2025-11-20 00:06:25,420 - INFO - 
+[188/464] (#188) Global Equities Group Inc.
+2025-11-20 00:06:25,420 - INFO - Searching for website...
+2025-11-20 00:06:25,718 - INFO -   ✗ No emails found
+2025-11-20 00:06:27,721 - INFO - 
+[189/464] (#189) Global Gaming & Hospitality LLC
+2025-11-20 00:06:27,722 - INFO - Searching for website...
+2025-11-20 00:06:27,879 - INFO -   ✗ No emails found
+2025-11-20 00:06:29,884 - INFO - 
+[190/464] (#190) Goldin Associates L.L.C.
+2025-11-20 00:06:29,885 - INFO - Searching for website...
+2025-11-20 00:06:30,133 - INFO -   ✗ No emails found
+2025-11-20 00:06:32,135 - INFO - 
+[191/464] (#191) Goldmark Advisers, Inc.
+2025-11-20 00:06:32,136 - INFO - Searching for website...
+2025-11-20 00:06:32,566 - INFO -   Guessed: https://goldmarkadvisers.com
+2025-11-20 00:06:33,806 - INFO -   ✓ 1 emails: jmg@goldmarkadvisers.com
+2025-11-20 00:06:35,810 - INFO - 
+[192/464] (#192) Goodrich Capital LLC.
+2025-11-20 00:06:35,810 - INFO - Searching for website...
+2025-11-20 00:06:36,122 - INFO -   ✗ No emails found
+2025-11-20 00:06:38,127 - INFO - 
+[193/464] (#193) Gordian Group, LLC
+2025-11-20 00:06:38,128 - INFO - Searching for website...
+2025-11-20 00:06:38,734 - INFO -   Guessed: https://gordian.com
+2025-11-20 00:06:39,029 - INFO -   ✗ No emails found
+2025-11-20 00:06:41,035 - INFO - 
+[194/464] (#194) Gottesman Company
+2025-11-20 00:06:41,035 - INFO - Searching for website...
+2025-11-20 00:06:41,269 - INFO -   ✗ No emails found
+2025-11-20 00:06:43,274 - INFO - 
+[195/464] (#195) Gramercy Partners LLC
+2025-11-20 00:06:43,275 - INFO - Searching for website...
+2025-11-20 00:06:43,787 - INFO -   Guessed: https://gramercy.com
+2025-11-20 00:06:44,377 - INFO -   ✗ No emails found
+2025-11-20 00:06:46,378 - INFO - 
+[196/464] (#196) Grandwood Capital LLC
+2025-11-20 00:06:46,379 - INFO - Searching for website...
+2025-11-20 00:06:49,983 - INFO -   ✗ No emails found
+2025-11-20 00:06:51,988 - INFO - 
+[197/464] (#197) Green River Energy Partners
+2025-11-20 00:06:51,989 - INFO - Searching for website...
+2025-11-20 00:06:52,416 - INFO -   Guessed: https://greenriverenergy.com
+2025-11-20 00:06:52,637 - INFO -   ✓ 4 emails: dmorris@greenriverenergy.com, info@greenriverenergy.com, msimons@greenriverenergy.com, rmays@greenriverenergy.com
+2025-11-20 00:06:54,642 - INFO - 
+[198/464] (#198) Greenhill & Co., Inc. (NYSE:GHL)
+2025-11-20 00:06:54,643 - INFO - Searching for website...
+2025-11-20 00:06:54,912 - INFO -   ✗ No emails found
+2025-11-20 00:06:56,918 - INFO - 
+[199/464] (#199) GreenHills Ventures, LLC.
+2025-11-20 00:06:56,918 - INFO - Searching for website...
+2025-11-20 00:06:58,127 - INFO -   Guessed: https://greenhillsventures.com
+2025-11-20 00:07:01,286 - INFO -   ✗ No emails found
+2025-11-20 00:07:03,291 - INFO - 
+[200/464] (#200) Greentech Capital Advisors
+2025-11-20 00:07:03,291 - INFO - Searching for website...
+2025-11-20 00:07:03,789 - INFO -   Guessed: https://greentechadvisors.com
+2025-11-20 00:07:04,030 - INFO -   ✗ No emails found
+2025-11-20 00:07:06,036 - INFO - 
+============================================================
+2025-11-20 00:07:06,037 - INFO - Progress: 200/464
+2025-11-20 00:07:06,037 - INFO - Websites: 67 (33.5%)
+2025-11-20 00:07:06,037 - INFO - Emails: 28 (14.0%)
+2025-11-20 00:07:06,037 - INFO - Rate: 16.4/min | ETA: 16.1 min
+2025-11-20 00:07:06,038 - INFO - ============================================================
+
+2025-11-20 00:07:06,038 - INFO - 
+[201/464] (#201) Gridley & Company LLC
+2025-11-20 00:07:06,038 - INFO - Searching for website...
+2025-11-20 00:07:06,653 - INFO -   ✗ No emails found
+2025-11-20 00:07:08,657 - INFO - 
+[202/464] (#202) Groton Partners
+2025-11-20 00:07:08,658 - INFO - Searching for website...
+2025-11-20 00:07:09,124 - INFO -   ✗ No emails found
+2025-11-20 00:07:11,128 - INFO - 
+[203/464] (#203) H.C. Wainwright & Co., Inc.
+2025-11-20 00:07:11,128 - INFO - Searching for website...
+2025-11-20 00:07:11,844 - INFO -   ✗ No emails found
+2025-11-20 00:07:13,845 - INFO - 
+[204/464] (#204) Harbor View Strategic Investments, Inc.
+2025-11-20 00:07:13,845 - INFO - Searching for website...
+2025-11-20 00:07:14,193 - INFO -   ✗ No emails found
+2025-11-20 00:07:16,196 - INFO - 
+[205/464] (#205) Harlan Company, Inc, The
+2025-11-20 00:07:16,197 - INFO - Searching for website...
+2025-11-20 00:07:16,696 - INFO -   ✗ No emails found
+2025-11-20 00:07:18,699 - INFO - 
+[206/464] (#206) Harmon & Co.
+2025-11-20 00:07:18,699 - INFO - Searching for website...
+2025-11-20 00:07:24,064 - INFO -   ✗ No emails found
+2025-11-20 00:07:26,068 - INFO - 
+[207/464] (#207) Hayfield Capital LLC
+2025-11-20 00:07:26,069 - INFO - Searching for website...
+2025-11-20 00:07:26,591 - INFO -   Guessed: https://hayfield.com
+2025-11-20 00:07:26,723 - INFO -   ✗ No emails found
+2025-11-20 00:07:28,726 - INFO - 
+[208/464] (#208) HCFP Brenner Securities LLC
+2025-11-20 00:07:28,727 - INFO - Searching for website...
+2025-11-20 00:07:29,066 - INFO -   ✗ No emails found
+2025-11-20 00:07:31,069 - INFO - 
+[209/464] (#209) Henley Advisors, LLC
+2025-11-20 00:07:31,069 - INFO - Searching for website...
+2025-11-20 00:07:32,236 - INFO -   Guessed: https://henleyadvisors.com
+2025-11-20 00:07:32,473 - INFO -   ✗ No emails found
+2025-11-20 00:07:34,474 - INFO - 
+[210/464] (#210) Hermes Capital Advisors, LLC
+2025-11-20 00:07:34,475 - INFO - Searching for website...
+2025-11-20 00:07:34,676 - INFO -   ✗ No emails found
+2025-11-20 00:07:36,682 - INFO - 
+[211/464] (#211) Hobbs Melville Securities Corp.
+2025-11-20 00:07:36,682 - INFO - Searching for website...
+2025-11-20 00:07:36,895 - INFO -   ✗ No emails found
+2025-11-20 00:07:38,900 - INFO - 
+[212/464] (#212) Holbrook Capital, LLC
+2025-11-20 00:07:38,900 - INFO - Searching for website...
+2025-11-20 00:07:39,322 - INFO -   Guessed: https://holbrook.com
+2025-11-20 00:07:39,516 - INFO -   ✓ 1 emails: connect@holbrook.com
+2025-11-20 00:07:41,520 - INFO - 
+[213/464] (#213) Hornblower & Weeks
+2025-11-20 00:07:41,520 - INFO - Searching for website...
+2025-11-20 00:07:49,797 - INFO -   ✗ No emails found
+2025-11-20 00:07:51,801 - INFO - 
+[214/464] (#214) Howland Partners LLC
+2025-11-20 00:07:51,802 - INFO - Searching for website...
+2025-11-20 00:07:52,525 - INFO -   Guessed: https://howland.net
+2025-11-20 00:07:52,833 - INFO -   ✗ No emails found
+2025-11-20 00:07:54,838 - INFO - 
+[215/464] (#215) HT Capital Advisors LLC
+2025-11-20 00:07:54,838 - INFO - Searching for website...
+2025-11-20 00:07:55,267 - INFO -   Guessed: https://htadvisors.com
+2025-11-20 00:07:55,547 - INFO -   ✗ No emails found
+2025-11-20 00:07:57,552 - INFO - 
+[216/464] (#216) Hudson Financial Partners LLC
+2025-11-20 00:07:57,553 - INFO - Searching for website...
+2025-11-20 00:07:58,087 - INFO -   Guessed: https://hudsonfinancial.com
+2025-11-20 00:07:58,690 - INFO -   ✗ No emails found
+2025-11-20 00:08:00,692 - INFO - 
+[217/464] (#217) Hughes Klaiber LLC
+2025-11-20 00:08:00,692 - INFO - Searching for website...
+2025-11-20 00:08:01,039 - INFO -   ✗ No emails found
+2025-11-20 00:08:03,042 - INFO - 
+[218/464] (#218) Hyde Park Advisors, LLC
+2025-11-20 00:08:03,042 - INFO - Searching for website...
+2025-11-20 00:08:05,224 - INFO -   Guessed: https://hydeparkadvisors.com
+2025-11-20 00:08:05,378 - INFO -   ✓ 1 emails: info@hydeparkadvisors.com
+2025-11-20 00:08:07,383 - INFO - 
+[219/464] (#219) ICM Capital Markets Ltd.
+2025-11-20 00:08:07,384 - INFO - Searching for website...
+2025-11-20 00:08:07,701 - INFO -   ✗ No emails found
+2025-11-20 00:08:09,707 - INFO - 
+[220/464] (#220) IDG Capital Group, Inc.
+2025-11-20 00:08:09,707 - INFO - Searching for website...
+2025-11-20 00:08:10,140 - INFO -   Guessed: https://idg.com
+2025-11-20 00:08:10,361 - INFO -   ✓ 1 emails: press@idc.com
+2025-11-20 00:08:12,365 - INFO - 
+[221/464] (#221) IFS Capital Advisors, LLC
+2025-11-20 00:08:12,365 - INFO - Searching for website...
+2025-11-20 00:08:13,389 - INFO -   Guessed: https://ifsadvisors.net
+2025-11-20 00:08:13,976 - INFO -   ✓ 1 emails: info@ifsadvisors.com
+2025-11-20 00:08:15,978 - INFO - 
+[222/464] (#222) IGCS Corp
+2025-11-20 00:08:15,978 - INFO - Searching for website...
+2025-11-20 00:08:16,451 - INFO -   Guessed: https://igcs.com
+2025-11-20 00:08:16,675 - INFO -   ✗ No emails found
+2025-11-20 00:08:18,680 - INFO - 
+[223/464] (#223) Impetus Capital, LLC
+2025-11-20 00:08:18,680 - INFO - Searching for website...
+2025-11-20 00:08:20,731 - INFO -   Guessed: https://impetus.com
+2025-11-20 00:08:22,012 - INFO -   ✗ No emails found
+2025-11-20 00:08:24,017 - INFO - 
+[224/464] (#224) IndiGo Securities, LLC
+2025-11-20 00:08:24,018 - INFO - Searching for website...
+2025-11-20 00:08:24,231 - INFO -   ✗ No emails found
+2025-11-20 00:08:26,237 - INFO - 
+[225/464] (#225) InGlobalVest, Inc.
+2025-11-20 00:08:26,237 - INFO - Searching for website...
+2025-11-20 00:08:26,629 - INFO -   ✗ No emails found
+2025-11-20 00:08:28,632 - INFO - 
+============================================================
+2025-11-20 00:08:28,632 - INFO - Progress: 225/464
+2025-11-20 00:08:28,632 - INFO - Websites: 78 (34.7%)
+2025-11-20 00:08:28,632 - INFO - Emails: 32 (14.2%)
+2025-11-20 00:08:28,633 - INFO - Rate: 16.6/min | ETA: 14.4 min
+2025-11-20 00:08:28,633 - INFO - ============================================================
+
+2025-11-20 00:08:28,633 - INFO - 
+[226/464] (#226) Innovation Advisors, Inc.
+2025-11-20 00:08:28,633 - INFO - Searching for website...
+2025-11-20 00:08:32,451 - INFO -   Guessed: https://innovationadvisors.net
+2025-11-20 00:08:32,577 - INFO -   ✗ No emails found
+2025-11-20 00:08:34,582 - INFO - 
+[227/464] (#227) InSync Analytics LLC
+2025-11-20 00:08:34,583 - INFO - Searching for website...
+2025-11-20 00:08:35,544 - INFO -   Guessed: https://insyncanalytics.com
+2025-11-20 00:08:35,968 - INFO -   ✓ 3 emails: info@qutoneceramic.com, inquiries@insyncanalytics.com, support@insyncanalytics.com
+2025-11-20 00:08:37,974 - INFO - 
+[228/464] (#228) Intaglio Partners, LLC
+2025-11-20 00:08:37,974 - INFO - Searching for website...
+2025-11-20 00:08:38,656 - INFO -   ✗ No emails found
+2025-11-20 00:08:40,658 - INFO - 
+[229/464] (#229) Integration Capital & Trade, Inc.
+2025-11-20 00:08:40,659 - INFO - Searching for website...
+2025-11-20 00:08:40,870 - INFO -   ✗ No emails found
+2025-11-20 00:08:42,876 - INFO - 
+[230/464] (#230) Integrity Square LLC
+2025-11-20 00:08:42,876 - INFO - Searching for website...
+2025-11-20 00:08:47,189 - INFO -   ✗ No emails found
+2025-11-20 00:08:49,191 - INFO - 
+[231/464] (#231) Intelligent Edge Advisors, LLC
+2025-11-20 00:08:49,191 - INFO - Searching for website...
+2025-11-20 00:08:49,404 - INFO -   ✗ No emails found
+2025-11-20 00:08:51,407 - INFO - 
+[232/464] (#232) INTL FCStone Inc. (NasdaqGS:INTL)
+2025-11-20 00:08:51,407 - INFO - Searching for website...
+2025-11-20 00:08:51,577 - INFO -   ✗ No emails found
+2025-11-20 00:08:53,579 - INFO - 
+[233/464] (#233) Intrepid LLC
+2025-11-20 00:08:53,580 - INFO - Searching for website...
+2025-11-20 00:08:55,530 - INFO -   Guessed: https://intrepid.net
+2025-11-20 00:08:56,430 - INFO -   ✓ 1 emails: katie@intrepid.net
+2025-11-20 00:08:58,432 - INFO - 
+[234/464] (#234) Inverlink USA, Inc.
+2025-11-20 00:08:58,433 - INFO - Searching for website...
+2025-11-20 00:08:58,649 - INFO -   ✗ No emails found
+2025-11-20 00:09:00,653 - INFO - 
+[235/464] (#235) Ion Partners LLC
+2025-11-20 00:09:00,654 - INFO - Searching for website...
+2025-11-20 00:09:06,023 - INFO -   Guessed: https://ion.net
+2025-11-20 00:09:06,057 - INFO -   ✗ No emails found
+2025-11-20 00:09:08,063 - INFO - 
+[236/464] (#236) iQ Venture Partners, Inc.
+2025-11-20 00:09:08,063 - INFO - Searching for website...
+2025-11-20 00:09:09,071 - INFO -   Guessed: https://iqventure.com
+2025-11-20 00:09:09,492 - INFO -   ✓ 1 emails: office@iqventure.com
+2025-11-20 00:09:11,497 - INFO - 
+[237/464] (#237) ISG Solid Capital Markets, LLC
+2025-11-20 00:09:11,498 - INFO - Searching for website...
+2025-11-20 00:09:11,658 - INFO -   ✗ No emails found
+2025-11-20 00:09:13,661 - INFO - 
+[238/464] (#238) J. W. Barclay & Co., Inc.
+2025-11-20 00:09:13,661 - INFO - Searching for website...
+2025-11-20 00:09:13,819 - INFO -   ✗ No emails found
+2025-11-20 00:09:15,823 - INFO - 
+[239/464] (#239) JDA Partners LLC
+2025-11-20 00:09:15,824 - INFO - Searching for website...
+2025-11-20 00:09:16,452 - INFO -   Guessed: https://jda.com
+2025-11-20 00:09:17,153 - INFO -   ✓ 1 emails: patricia.harris@blueyonder.com
+2025-11-20 00:09:19,157 - INFO - 
+[240/464] (#240) Jefferies Group Inc. (NYSE:JEF)
+2025-11-20 00:09:19,157 - INFO - Searching for website...
+2025-11-20 00:09:19,322 - INFO -   ✗ No emails found
+2025-11-20 00:09:21,330 - INFO - 
+[241/464] (#241) JG Capital Inc.
+2025-11-20 00:09:21,330 - INFO - Searching for website...
+2025-11-20 00:09:21,715 - INFO -   ✗ No emails found
+2025-11-20 00:09:23,720 - INFO - 
+[242/464] (#242) Junewicz & Co. Inc.
+2025-11-20 00:09:23,721 - INFO - Searching for website...
+2025-11-20 00:09:23,915 - INFO -   ✗ No emails found
+2025-11-20 00:09:25,919 - INFO - 
+[243/464] (#243) Kaufman Bros., L.P.
+2025-11-20 00:09:25,920 - INFO - Searching for website...
+2025-11-20 00:09:26,078 - INFO -   ✗ No emails found
+2025-11-20 00:09:28,084 - INFO - 
+[244/464] (#244) KBW Inc (NYSE:KBW)
+2025-11-20 00:09:28,084 - INFO - Searching for website...
+2025-11-20 00:09:28,239 - INFO -   ✗ No emails found
+2025-11-20 00:09:30,240 - INFO - 
+[245/464] (#245) Kendall Capital Partners
+2025-11-20 00:09:30,240 - INFO - Searching for website...
+2025-11-20 00:09:31,224 - INFO -   ✗ No emails found
+2025-11-20 00:09:33,229 - INFO - 
+[246/464] (#246) Kestenbaum Associates LLC
+2025-11-20 00:09:33,230 - INFO - Searching for website...
+2025-11-20 00:09:33,376 - INFO -   ✗ No emails found
+2025-11-20 00:09:35,380 - INFO - 
+[247/464] (#247) Key & Company LLC
+2025-11-20 00:09:35,380 - INFO - Searching for website...
+2025-11-20 00:09:40,670 - INFO -   ✗ No emails found
+2025-11-20 00:09:42,675 - INFO - 
+[248/464] (#248) Key Business Advisory Services, Inc.
+2025-11-20 00:09:42,675 - INFO - Searching for website...
+2025-11-20 00:09:42,820 - INFO -   ✗ No emails found
+2025-11-20 00:09:44,824 - INFO - 
+[249/464] (#249) Kidron Corporate Advisors LLC
+2025-11-20 00:09:44,824 - INFO - Searching for website...
+2025-11-20 00:09:45,043 - INFO -   ✗ No emails found
+2025-11-20 00:09:47,046 - INFO - 
+[250/464] (#250) Kinetic Advisors, LLC
+2025-11-20 00:09:47,046 - INFO - Searching for website...
+2025-11-20 00:09:47,327 - INFO -   Guessed: https://kineticadvisors.com
+2025-11-20 00:09:47,952 - INFO -   ✓ 1 emails: info@kineticadvisors.com
+2025-11-20 00:09:49,957 - INFO - 
+============================================================
+2025-11-20 00:09:49,957 - INFO - Progress: 250/464
+2025-11-20 00:09:49,958 - INFO - Websites: 85 (34.0%)
+2025-11-20 00:09:49,958 - INFO - Emails: 37 (14.8%)
+2025-11-20 00:09:49,958 - INFO - Rate: 16.8/min | ETA: 12.8 min
+2025-11-20 00:09:49,958 - INFO - ============================================================
+
+2025-11-20 00:09:49,958 - INFO - 
+[251/464] (#251) Kirkland Investors LLC
+2025-11-20 00:09:49,958 - INFO - Searching for website...
+2025-11-20 00:09:50,102 - INFO -   ✗ No emails found
+2025-11-20 00:09:52,106 - INFO - 
+[252/464] (#252) KTA Capital, LLC
+2025-11-20 00:09:52,107 - INFO - Searching for website...
+2025-11-20 00:09:52,412 - INFO -   Guessed: https://kta.com
+2025-11-20 00:09:52,980 - INFO -   ✓ 3 emails: ejones@kta.com, info@KTA.com, info@kta.com
+2025-11-20 00:09:54,984 - INFO - 
+[253/464] (#253) Laird Squared LLC
+2025-11-20 00:09:54,984 - INFO - Searching for website...
+2025-11-20 00:09:55,439 - INFO -   ✗ No emails found
+2025-11-20 00:09:57,444 - INFO - 
+[254/464] (#254) Landmark Ventures, Inc.
+2025-11-20 00:09:57,445 - INFO - Searching for website...
+2025-11-20 00:09:58,087 - INFO -   Guessed: https://landmarkventures.com
+2025-11-20 00:09:59,210 - INFO -   ✓ 2 emails: Email@address.com, youremail@mail.com
+2025-11-20 00:10:01,216 - INFO - 
+[255/464] (#255) Lazard Capital Markets, LLC
+2025-11-20 00:10:01,216 - INFO - Searching for website...
+2025-11-20 00:10:01,411 - INFO -   ✗ No emails found
+2025-11-20 00:10:03,411 - INFO - 
+[256/464] (#256) Ledgemont Capital Group LLC
+2025-11-20 00:10:03,412 - INFO - Searching for website...
+2025-11-20 00:10:03,705 - INFO -   ✗ No emails found
+2025-11-20 00:10:05,709 - INFO - 
+[257/464] (#257) Legacy Partners Group LLC
+2025-11-20 00:10:05,710 - INFO - Searching for website...
+2025-11-20 00:10:06,176 - INFO -   Guessed: https://legacy.com
+2025-11-20 00:10:06,690 - INFO -   ✗ No emails found
+2025-11-20 00:10:08,696 - INFO - 
+[258/464] (#258) Legend Merchant Group, Inc.
+2025-11-20 00:10:08,696 - INFO - Searching for website...
+2025-11-20 00:10:08,979 - INFO -   Guessed: https://legendmerchant.com
+2025-11-20 00:10:09,062 - INFO -   ✗ No emails found
+2025-11-20 00:10:11,067 - INFO - 
+[259/464] (#259) Lenox Hill Capital Advisors, Inc.
+2025-11-20 00:10:11,068 - INFO - Searching for website...
+2025-11-20 00:10:11,318 - INFO -   ✗ No emails found
+2025-11-20 00:10:13,324 - INFO - 
+[260/464] (#260) Leveraged Credit Management, Inc.
+2025-11-20 00:10:13,324 - INFO - Searching for website...
+2025-11-20 00:10:13,518 - INFO -   ✗ No emails found
+2025-11-20 00:10:15,519 - INFO - 
+[261/464] (#261) LIATI Group, LLC
+2025-11-20 00:10:15,520 - INFO - Searching for website...
+2025-11-20 00:10:15,792 - INFO -   ✗ No emails found
+2025-11-20 00:10:17,794 - INFO - 
+[262/464] (#262) Lighthouse Financial Group
+2025-11-20 00:10:17,795 - INFO - Searching for website...
+2025-11-20 00:10:22,027 - INFO -   Guessed: https://lighthousefinancial.net
+2025-11-20 00:10:22,668 - INFO -   ✓ 5 emails: bleach@lighthousefinancial.net, briley@lighthousefinancial.net, dzimmerman@lighthousefinancial.net, email@address.ext, info@lighthousefinancial.net
+2025-11-20 00:10:24,673 - INFO - 
+[263/464] (#263) Lightstone Securities, LLC
+2025-11-20 00:10:24,674 - INFO - Searching for website...
+2025-11-20 00:10:24,832 - INFO -   ✗ No emails found
+2025-11-20 00:10:26,836 - INFO - 
+[264/464] (#264) Livingston Securities LLC
+2025-11-20 00:10:26,837 - INFO - Searching for website...
+2025-11-20 00:10:27,294 - INFO -   Guessed: https://livingstonsecurities.com
+2025-11-20 00:10:28,008 - INFO -   ✓ 2 emails: jonathan@livingstonsecurities.com, media@livingstonsecurities.com
+2025-11-20 00:10:30,013 - INFO - 
+[265/464] (#265) Loughlin Meghji + Company
+2025-11-20 00:10:30,014 - INFO - Searching for website...
+2025-11-20 00:10:30,176 - INFO -   ✗ No emails found
+2025-11-20 00:10:32,181 - INFO - 
+[266/464] (#266) Ludlow Capital, Inc.
+2025-11-20 00:10:32,182 - INFO - Searching for website...
+2025-11-20 00:10:37,826 - INFO -   Guessed: https://ludlow.net
+2025-11-20 00:10:38,111 - INFO -   ✗ No emails found
+2025-11-20 00:10:40,116 - INFO - 
+[267/464] (#267) Luminary Capital
+2025-11-20 00:10:40,117 - INFO - Searching for website...
+2025-11-20 00:10:40,602 - INFO -   Guessed: https://luminary.com
+2025-11-20 00:10:41,191 - INFO -   ✓ 1 emails: hello@world.com
+2025-11-20 00:10:43,196 - INFO - 
+[268/464] (#268) M&A International, Inc.
+2025-11-20 00:10:43,197 - INFO - Searching for website...
+2025-11-20 00:10:53,023 - INFO -   ✗ No emails found
+2025-11-20 00:10:55,024 - INFO - 
+[269/464] (#269) MacKenzie Partners
+2025-11-20 00:10:55,024 - INFO - Searching for website...
+2025-11-20 00:10:59,290 - INFO -   ✗ No emails found
+2025-11-20 00:11:01,294 - INFO - 
+[270/464] (#270) Madison Park Group
+2025-11-20 00:11:01,294 - INFO - Searching for website...
+2025-11-20 00:11:01,835 - INFO -   Guessed: https://madisonpark.com
+2025-11-20 00:11:04,400 - INFO -   ✓ 1 emails: info@madisonpark.com
+2025-11-20 00:11:06,402 - INFO - 
+[271/464] (#271) Madison Williams and Company LLC
+2025-11-20 00:11:06,403 - INFO - Searching for website...
+2025-11-20 00:11:06,558 - INFO -   ✗ No emails found
+2025-11-20 00:11:08,563 - INFO - 
+[272/464] (#272) Maidstone Financial, Inc.
+2025-11-20 00:11:08,564 - INFO - Searching for website...
+2025-11-20 00:11:08,699 - INFO -   ✗ No emails found
+2025-11-20 00:11:10,704 - INFO - 
+[273/464] (#273) Manhattan Investment Partners, LLC
+2025-11-20 00:11:10,704 - INFO - Searching for website...
+2025-11-20 00:11:11,004 - INFO -   ✗ No emails found
+2025-11-20 00:11:13,005 - INFO - 
+[274/464] (#274) Mantra Capital, LLC
+2025-11-20 00:11:13,006 - INFO - Searching for website...
+2025-11-20 00:11:13,309 - INFO -   ✗ No emails found
+2025-11-20 00:11:15,310 - INFO - 
+[275/464] (#275) Marco Polo Partners
+2025-11-20 00:11:15,311 - INFO - Searching for website...
+2025-11-20 00:11:15,566 - INFO -   Guessed: https://marcopolo.com
+2025-11-20 00:11:15,620 - INFO -   ✓ 2 emails: agustinamingote@gmail.com, amkryukov@gmail.com
+2025-11-20 00:11:17,624 - INFO - 
+============================================================
+2025-11-20 00:11:17,625 - INFO - Progress: 275/464
+2025-11-20 00:11:17,625 - INFO - Websites: 95 (34.5%)
+2025-11-20 00:11:17,625 - INFO - Emails: 44 (16.0%)
+2025-11-20 00:11:17,625 - INFO - Rate: 16.8/min | ETA: 11.3 min
+2025-11-20 00:11:17,625 - INFO - ============================================================
+
+2025-11-20 00:11:17,625 - INFO - 
+[276/464] (#276) Maren Group, LLC
+2025-11-20 00:11:17,625 - INFO - Searching for website...
+2025-11-20 00:11:18,165 - INFO -   Guessed: https://maren.com
+2025-11-20 00:11:18,946 - INFO -   ✓ 1 emails: info@maren.com
+2025-11-20 00:11:20,952 - INFO - 
+[277/464] (#277) Marketing Management Group, Inc.
+2025-11-20 00:11:20,952 - INFO - Searching for website...
+2025-11-20 00:11:21,235 - INFO -   ✗ No emails found
+2025-11-20 00:11:23,240 - INFO - 
+[278/464] (#278) Marlin & Associates Holding LLC
+2025-11-20 00:11:23,240 - INFO - Searching for website...
+2025-11-20 00:11:23,377 - INFO -   ✗ No emails found
+2025-11-20 00:11:25,381 - INFO - 
+[279/464] (#279) Masson & Company, LLC
+2025-11-20 00:11:25,382 - INFO - Searching for website...
+2025-11-20 00:11:25,584 - INFO -   ✗ No emails found
+2025-11-20 00:11:27,590 - INFO - 
+[280/464] (#280) Matthew Bass & Associates Inc.
+2025-11-20 00:11:27,591 - INFO - Searching for website...
+2025-11-20 00:11:27,860 - INFO -   ✗ No emails found
+2025-11-20 00:11:29,866 - INFO - 
+[281/464] (#281) Maxim Group, LLC
+2025-11-20 00:11:29,866 - INFO - Searching for website...
+2025-11-20 00:11:30,350 - INFO -   Guessed: https://maxim.com
+2025-11-20 00:11:30,753 - INFO -   ✗ No emails found
+2025-11-20 00:11:32,758 - INFO - 
+[282/464] (#282) McFarland Dewey & Company LLC
+2025-11-20 00:11:32,759 - INFO - Searching for website...
+2025-11-20 00:11:32,911 - INFO -   ✗ No emails found
+2025-11-20 00:11:34,915 - INFO - 
+[283/464] (#283) McNicoll, Lewis & Vlak LLC
+2025-11-20 00:11:34,916 - INFO - Searching for website...
+2025-11-20 00:11:35,111 - INFO -   ✗ No emails found
+2025-11-20 00:11:37,116 - INFO - 
+[284/464] (#284) Media Advisory Partners, LLC
+2025-11-20 00:11:37,117 - INFO - Searching for website...
+2025-11-20 00:11:38,015 - INFO -   ✗ No emails found
+2025-11-20 00:11:40,016 - INFO - 
+[285/464] (#285) MediaTech Capital Partners
+2025-11-20 00:11:40,017 - INFO - Searching for website...
+2025-11-20 00:11:45,338 - INFO -   Guessed: https://mediatech.net
+2025-11-20 00:11:45,372 - INFO -   ✗ No emails found
+2025-11-20 00:11:47,376 - INFO - 
+[286/464] (#286) Mercer Capital, Ltd.
+2025-11-20 00:11:47,376 - INFO - Searching for website...
+2025-11-20 00:11:47,643 - INFO -   Guessed: https://mercerltd.com
+2025-11-20 00:11:48,953 - INFO -   ✓ 1 emails: Dan@MercerLTD.com
+2025-11-20 00:11:50,958 - INFO - 
+[287/464] (#287) Merchant & Schumacher Associates, LLC
+2025-11-20 00:11:50,958 - INFO - Searching for website...
+2025-11-20 00:11:51,101 - INFO -   ✗ No emails found
+2025-11-20 00:11:53,106 - INFO - 
+[288/464] (#288) Mercury Capital Advisors, LLC
+2025-11-20 00:11:53,108 - INFO - Searching for website...
+2025-11-20 00:11:55,000 - INFO -   Guessed: https://mercuryadvisors.com
+2025-11-20 00:11:55,944 - INFO -   ✓ 1 emails: alexander@mercuryadvisors.com
+2025-11-20 00:11:57,950 - INFO - 
+[289/464] (#289) Meredith Financial Group Inc.
+2025-11-20 00:11:57,950 - INFO - Searching for website...
+2025-11-20 00:11:58,373 - INFO -   Guessed: https://meredithfinancial.com
+2025-11-20 00:11:58,699 - INFO -   ✗ No emails found
+2025-11-20 00:12:00,704 - INFO - 
+[290/464] (#290) MESA
+2025-11-20 00:12:00,705 - INFO - Searching for website...
+2025-11-20 00:12:02,156 - INFO -   ✗ No emails found
+2025-11-20 00:12:04,162 - INFO - 
+[291/464] (#291) Messier Partners, LLC
+2025-11-20 00:12:04,162 - INFO - Searching for website...
+2025-11-20 00:12:04,638 - INFO -   ✗ No emails found
+2025-11-20 00:12:06,642 - INFO - 
+[292/464] (#292) Meyers Associates, L.P.
+2025-11-20 00:12:06,643 - INFO - Searching for website...
+2025-11-20 00:12:11,862 - INFO -   ✗ No emails found
+2025-11-20 00:12:13,867 - INFO - 
+[293/464] (#293) MGN Capital
+2025-11-20 00:12:13,868 - INFO - Searching for website...
+2025-11-20 00:12:19,179 - INFO -   ✗ No emails found
+2025-11-20 00:12:21,185 - INFO - 
+[294/464] (#294) Mid-Market Securities, LLC
+2025-11-20 00:12:21,185 - INFO - Searching for website...
+2025-11-20 00:12:26,375 - INFO -   ✗ No emails found
+2025-11-20 00:12:28,381 - INFO - 
+[295/464] (#295) Milbank Roy & Co. LLC
+2025-11-20 00:12:28,382 - INFO - Searching for website...
+2025-11-20 00:12:28,530 - INFO -   ✗ No emails found
+2025-11-20 00:12:30,536 - INFO - 
+[296/464] (#296) Miller Buckfire & Co., LLC
+2025-11-20 00:12:30,537 - INFO - Searching for website...
+2025-11-20 00:12:30,692 - INFO -   ✗ No emails found
+2025-11-20 00:12:32,697 - INFO - 
+[297/464] (#297) Millrock Partners, LLC
+2025-11-20 00:12:32,698 - INFO - Searching for website...
+2025-11-20 00:12:33,095 - INFO -   Guessed: https://millrock.net
+2025-11-20 00:12:33,238 - INFO -   ✗ No emails found
+2025-11-20 00:12:35,244 - INFO - 
+[298/464] (#298) Mission Capital Advisors, LLC
+2025-11-20 00:12:35,244 - INFO - Searching for website...
+2025-11-20 00:12:40,490 - INFO -   ✗ No emails found
+2025-11-20 00:12:42,494 - INFO - 
+[299/464] (#299) Moelis & Company LLC
+2025-11-20 00:12:42,495 - INFO - Searching for website...
+2025-11-20 00:12:47,736 - INFO -   ✗ No emails found
+2025-11-20 00:12:49,741 - INFO - 
+[300/464] (#300) Monarch Capital Group, LLC
+2025-11-20 00:12:49,742 - INFO - Searching for website...
+2025-11-20 00:12:50,216 - INFO -   Guessed: https://monarch.com
+2025-11-20 00:12:51,009 - INFO -   ✓ 1 emails: support@monarch.com
+2025-11-20 00:12:53,015 - INFO - 
+============================================================
+2025-11-20 00:12:53,016 - INFO - Progress: 300/464
+2025-11-20 00:12:53,016 - INFO - Websites: 103 (34.3%)
+2025-11-20 00:12:53,016 - INFO - Emails: 48 (16.0%)
+2025-11-20 00:12:53,016 - INFO - Rate: 16.7/min | ETA: 9.8 min
+2025-11-20 00:12:53,016 - INFO - ============================================================
+
+2025-11-20 00:12:53,016 - INFO - 
+[301/464] (#301) Monness Crespi, Hardt & Co. Inc.
+2025-11-20 00:12:53,017 - INFO - Searching for website...
+2025-11-20 00:12:53,159 - INFO -   ✗ No emails found
+2025-11-20 00:12:55,163 - INFO - 
+[302/464] (#302) Morgan Joseph TriArtisan Group Inc.
+2025-11-20 00:12:55,163 - INFO - Searching for website...
+2025-11-20 00:12:55,325 - INFO -   ✗ No emails found
+2025-11-20 00:12:57,328 - INFO - 
+[303/464] (#303) Morgan Joseph TriArtisan LLC
+2025-11-20 00:12:57,328 - INFO - Searching for website...
+2025-11-20 00:12:57,424 - INFO -   ✗ No emails found
+2025-11-20 00:12:59,427 - INFO - 
+[304/464] (#304) Morgan Schiff & Co., Inc
+2025-11-20 00:12:59,428 - INFO - Searching for website...
+2025-11-20 00:12:59,564 - INFO -   ✗ No emails found
+2025-11-20 00:13:01,570 - INFO - 
+[305/464] (#305) Morgan Stanley (NYSE:MS)
+2025-11-20 00:13:01,570 - INFO - Searching for website...
+2025-11-20 00:13:01,712 - INFO -   ✗ No emails found
+2025-11-20 00:13:03,717 - INFO - 
+[306/464] (#306) Morgen, Evan & Company, Inc.
+2025-11-20 00:13:03,718 - INFO - Searching for website...
+2025-11-20 00:13:03,879 - INFO -   ✗ No emails found
+2025-11-20 00:13:05,883 - INFO - 
+[307/464] (#307) MTS Health Partners, L.P.
+2025-11-20 00:13:05,884 - INFO - Searching for website...
+2025-11-20 00:13:06,014 - INFO -   ✗ No emails found
+2025-11-20 00:13:08,016 - INFO - 
+[308/464] (#308) Murphy & Durieu, L.P.
+2025-11-20 00:13:08,017 - INFO - Searching for website...
+2025-11-20 00:13:08,154 - INFO -   ✗ No emails found
+2025-11-20 00:13:10,157 - INFO - 
+[309/464] (#309) Mystic Capital Advisors Group LLC
+2025-11-20 00:13:10,158 - INFO - Searching for website...
+2025-11-20 00:13:10,416 - INFO -   ✗ No emails found
+2025-11-20 00:13:12,417 - INFO - 
+[310/464] (#310) Nanes Delorme Capital Management LLC
+2025-11-20 00:13:12,417 - INFO - Searching for website...
+2025-11-20 00:13:12,675 - INFO -   ✗ No emails found
+2025-11-20 00:13:14,679 - INFO - 
+[311/464] (#311) National Holdings Corp. (OTCBB:NHLD)
+2025-11-20 00:13:14,680 - INFO - Searching for website...
+2025-11-20 00:13:14,830 - INFO -   ✗ No emails found
+2025-11-20 00:13:16,835 - INFO - 
+[312/464] (#312) Navidar Group LLC
+2025-11-20 00:13:16,836 - INFO - Searching for website...
+2025-11-20 00:13:20,110 - INFO -   Guessed: https://navidar.com
+2025-11-20 00:13:27,722 - INFO -   ✗ No emails found
+2025-11-20 00:13:29,725 - INFO - 
+[313/464] (#313) Net Worth Solutions, Inc.
+2025-11-20 00:13:29,726 - INFO - Searching for website...
+2025-11-20 00:13:30,282 - INFO -   ✗ No emails found
+2025-11-20 00:13:32,285 - INFO - 
+[314/464] (#314) NetCap Corporation
+2025-11-20 00:13:32,285 - INFO - Searching for website...
+2025-11-20 00:13:32,481 - INFO -   ✗ No emails found
+2025-11-20 00:13:34,487 - INFO - 
+[315/464] (#315) New Castle Financial Services LLC
+2025-11-20 00:13:34,487 - INFO - Searching for website...
+2025-11-20 00:13:35,389 - INFO -   ✗ No emails found
+2025-11-20 00:13:37,395 - INFO - 
+[316/464] (#316) Newbury Capital Partners, LLC
+2025-11-20 00:13:37,395 - INFO - Searching for website...
+2025-11-20 00:13:37,874 - INFO -   Guessed: https://newbury.com
+2025-11-20 00:13:38,986 - INFO -   ✓ 1 emails: customerservice@newburycomics.com
+2025-11-20 00:13:40,992 - INFO - 
+[317/464] (#317) Newfield Capital, Inc.
+2025-11-20 00:13:40,992 - INFO - Searching for website...
+2025-11-20 00:13:46,393 - INFO -   ✗ No emails found
+2025-11-20 00:13:48,396 - INFO - 
+[318/464] (#318) NewOak Capital LLC
+2025-11-20 00:13:48,396 - INFO - Searching for website...
+2025-11-20 00:13:49,005 - INFO -   Guessed: https://newoak.com
+2025-11-20 00:13:49,943 - INFO -   ✓ 3 emails: gkilberg@newoak.com, jfrischling@newoak.com, rdvari@newoak.com
+2025-11-20 00:13:51,948 - INFO - 
+[319/464] (#319) Noble Financial Group, Inc.
+2025-11-20 00:13:51,948 - INFO - Searching for website...
+2025-11-20 00:13:52,544 - INFO -   Guessed: https://noblefinancial.net
+2025-11-20 00:13:52,591 - INFO -   ✗ No emails found
+2025-11-20 00:13:54,596 - INFO - 
+[320/464] (#320) Nordberg Capital, Inc.
+2025-11-20 00:13:54,596 - INFO - Searching for website...
+2025-11-20 00:13:55,793 - INFO -   Guessed: https://nordberg.net
+2025-11-20 00:13:55,959 - INFO -   ✗ No emails found
+2025-11-20 00:13:57,967 - INFO - 
+[321/464] (#321) North Sea Partners LLC
+2025-11-20 00:13:57,967 - INFO - Searching for website...
+2025-11-20 00:13:58,310 - INFO -   ✗ No emails found
+2025-11-20 00:14:00,312 - INFO - 
+[322/464] (#322) Nova Capital Partners, LLC
+2025-11-20 00:14:00,313 - INFO - Searching for website...
+2025-11-20 00:14:00,907 - INFO -   Guessed: https://nova.com
+2025-11-20 00:14:02,761 - INFO -   ✓ 1 emails: e7c5d00f7ff26a82791e5ece4cbfb27c@o4504566675341312.ingest.sentry.io
+2025-11-20 00:14:04,767 - INFO - 
+[323/464] (#323) Oasis Capital Partners, Inc.
+2025-11-20 00:14:04,767 - INFO - Searching for website...
+2025-11-20 00:14:06,281 - INFO -   Guessed: https://oasis.net
+2025-11-20 00:14:06,445 - INFO -   ✓ 1 emails: example@youremail.com
+2025-11-20 00:14:08,450 - INFO - 
+[324/464] (#324) Oberon Group, LLC
+2025-11-20 00:14:08,450 - INFO - Searching for website...
+2025-11-20 00:14:14,145 - INFO -   Guessed: https://oberon.net
+2025-11-20 00:14:14,376 - INFO -   ✓ 2 emails: support@LF.net, support@Oberon.net
+2025-11-20 00:14:16,381 - INFO - 
+[325/464] (#325) Odeon Capital Group LLC
+2025-11-20 00:14:16,382 - INFO - Searching for website...
+2025-11-20 00:14:26,722 - INFO -   ✗ No emails found
+2025-11-20 00:14:28,730 - INFO - 
+============================================================
+2025-11-20 00:14:28,730 - INFO - Progress: 325/464
+2025-11-20 00:14:28,731 - INFO - Websites: 111 (34.2%)
+2025-11-20 00:14:28,731 - INFO - Emails: 53 (16.3%)
+2025-11-20 00:14:28,731 - INFO - Rate: 16.6/min | ETA: 8.4 min
+2025-11-20 00:14:28,731 - INFO - ============================================================
+
+2025-11-20 00:14:28,731 - INFO - 
+[326/464] (#326) Odin Advisors, LLC
+2025-11-20 00:14:28,731 - INFO - Searching for website...
+2025-11-20 00:14:29,014 - INFO -   ✗ No emails found
+2025-11-20 00:14:31,017 - INFO - 
+[327/464] (#327) Oppenheimer Holdings Inc. (NYSE:OPY)
+2025-11-20 00:14:31,017 - INFO - Searching for website...
+2025-11-20 00:14:31,146 - INFO -   ✗ No emails found
+2025-11-20 00:14:33,148 - INFO - 
+[328/464] (#328) Pacific Alliance Limited, LLC
+2025-11-20 00:14:33,149 - INFO - Searching for website...
+2025-11-20 00:14:33,347 - INFO -   ✗ No emails found
+2025-11-20 00:14:35,352 - INFO - 
+[329/464] (#329) Palathena & Partners
+2025-11-20 00:14:35,352 - INFO - Searching for website...
+2025-11-20 00:14:35,508 - INFO -   ✗ No emails found
+2025-11-20 00:14:37,510 - INFO - 
+[330/464] (#330) PALAZZO Advisory | Acquisition
+2025-11-20 00:14:37,511 - INFO - Searching for website...
+2025-11-20 00:14:37,677 - INFO -   ✗ No emails found
+2025-11-20 00:14:39,682 - INFO - 
+[331/464] (#331) Paley Dixon, Inc.
+2025-11-20 00:14:39,684 - INFO - Searching for website...
+2025-11-20 00:14:39,892 - INFO -   Guessed: https://paleydixon.com
+2025-11-20 00:14:40,105 - INFO -   ✓ 1 emails: info@paleydixon.com
+2025-11-20 00:14:42,111 - INFO - 
+[332/464] (#332) Palladian Advisors
+2025-11-20 00:14:42,111 - INFO - Searching for website...
+2025-11-20 00:14:43,078 - INFO -   ✗ No emails found
+2025-11-20 00:14:45,082 - INFO - 
+[333/464] (#333) Palladium Capital Advisors, LLC
+2025-11-20 00:14:45,082 - INFO - Searching for website...
+2025-11-20 00:14:45,396 - INFO -   ✗ No emails found
+2025-11-20 00:14:47,401 - INFO - 
+[334/464] (#334) Paragon Capital Corporation
+2025-11-20 00:14:47,401 - INFO - Searching for website...
+2025-11-20 00:14:47,629 - INFO -   ✗ No emails found
+2025-11-20 00:14:49,631 - INFO - 
+[335/464] (#335) Paragon Capital Partners, LLC
+2025-11-20 00:14:49,632 - INFO - Searching for website...
+2025-11-20 00:14:50,252 - INFO -   ✗ No emails found
+2025-11-20 00:14:52,257 - INFO - 
+[336/464] (#336) Paramount BioCapital, Inc.
+2025-11-20 00:14:52,258 - INFO - Searching for website...
+2025-11-20 00:14:52,408 - INFO -   ✗ No emails found
+2025-11-20 00:14:54,413 - INFO - 
+[337/464] (#337) Paribas Capital Markets
+2025-11-20 00:14:54,414 - INFO - Searching for website...
+2025-11-20 00:14:54,567 - INFO -   ✗ No emails found
+2025-11-20 00:14:56,573 - INFO - 
+[338/464] (#338) Park Hill Group LLC
+2025-11-20 00:14:56,573 - INFO - Searching for website...
+2025-11-20 00:14:56,976 - INFO -   Guessed: https://parkhill.com
+2025-11-20 00:14:57,344 - INFO -   ✗ No emails found
+2025-11-20 00:14:59,350 - INFO - 
+[339/464] (#339) Perella Weinberg Partners LP
+2025-11-20 00:14:59,350 - INFO - Searching for website...
+2025-11-20 00:14:59,549 - INFO -   ✗ No emails found
+2025-11-20 00:15:01,555 - INFO - 
+[340/464] (#340) Perrin Holden & Davenport Capital Corp.
+2025-11-20 00:15:01,556 - INFO - Searching for website...
+2025-11-20 00:15:01,718 - INFO -   ✗ No emails found
+2025-11-20 00:15:03,721 - INFO - 
+[341/464] (#341) Peter J. Solomon Co.
+2025-11-20 00:15:03,722 - INFO - Searching for website...
+2025-11-20 00:15:03,926 - INFO -   ✗ No emails found
+2025-11-20 00:15:05,928 - INFO - 
+[342/464] (#342) Petsky Prunier LLC
+2025-11-20 00:15:05,928 - INFO - Searching for website...
+2025-11-20 00:15:06,092 - INFO -   ✗ No emails found
+2025-11-20 00:15:08,094 - INFO - 
+[343/464] (#343) Pharus Advisors, LLC
+2025-11-20 00:15:08,094 - INFO - Searching for website...
+2025-11-20 00:15:11,666 - INFO -   Guessed: https://pharusadvisors.com
+2025-11-20 00:15:21,142 - INFO -   ✓ 1 emails: info@pharus.com
+2025-11-20 00:15:23,146 - INFO - 
+[344/464] (#344) Platinum Equities, Inc.
+2025-11-20 00:15:23,146 - INFO - Searching for website...
+2025-11-20 00:15:23,494 - INFO -   ✗ No emails found
+2025-11-20 00:15:25,500 - INFO - 
+[345/464] (#345) POM Partners LLC
+2025-11-20 00:15:25,500 - INFO - Searching for website...
+2025-11-20 00:15:26,097 - INFO -   ✗ No emails found
+2025-11-20 00:15:28,103 - INFO - 
+[346/464] (#346) Primary Capital LLC
+2025-11-20 00:15:28,103 - INFO - Searching for website...
+2025-11-20 00:15:28,577 - INFO -   Guessed: https://primary.com
+2025-11-20 00:15:29,054 - INFO -   ✓ 2 emails: help@primary.com, u003ehelp@primary.com
